@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T21:18:00.000Z",
+  "updatedAt": "2026-12-19T14:59:00.000Z",
   "season": "2026–27",
   "schools": [
     {
@@ -285,6 +285,281 @@
     }
   ],
   "moves": [
+    {
+      "name": "Cube Gurley",
+      "position": "CB",
+      "class": "Jr.",
+      "height": "6-1",
+      "weight": 195,
+      "route": "South Alabama → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (Chris Hummer)",
+          "url": "https://x.com/247SportsPortal/status/2134118805836349847"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "1 tackle (0 solo, 1 assisted)",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "Did not see game action.",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "Did not see game action; redshirted.",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Braden Atkinson",
+      "position": "QB",
+      "class": "So.",
+      "height": "6-1",
+      "weight": 208,
+      "route": "Oregon State → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@mzenitz (CBS Sports / 247Sports)",
+          "url": "https://x.com/mzenitz/status/2134087290150674935"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "242-of-368 passing for 3,169 yards, 25 TDs, 3 INTs; 35 rushes for -7 yards, 2 TDs; 1 reception for 4 yards, 1 TD",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "268-of-407 passing for 3,611 yards, 34 TDs, 11 INTs; 14 rushes for 9 yards, 1 TD (Mercer)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Tylin Jackson",
+      "position": "DL",
+      "class": "R-Jr.",
+      "height": "6-4",
+      "weight": 255,
+      "route": "UAB → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@chris_hummer (247Sports)",
+          "url": "https://x.com/chris_hummer/status/2134080457042022417"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "28 tackles (14 solo, 14 assisted), 8.5 TFL, 3.5 sacks, 1 pass defended; All-American Conference Third Team",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "29 tackles (14 solo, 15 assisted), 5.5 TFL, 2.5 sacks, 2 forced fumbles, 1 pass defended (Eastern Washington)",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "24 tackles (8 solo, 16 assisted), 2.5 TFL, 1 sack (Eastern Washington)",
+            "sources": []
+          },
+          {
+            "year": 2023,
+            "line": "2 tackles (Eastern Washington)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Asher Cunningham",
+      "position": "LB",
+      "class": "Jr.",
+      "height": "6-2",
+      "weight": 240,
+      "route": "Utah State → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@chris_hummer (247Sports)",
+          "url": "https://x.com/chris_hummer/status/2134075967891251303"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "91 tackles (31 solo, 60 assisted), 3 sacks, 3 forced fumbles, 1 INT, 4 passes defended",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "83 tackles (47 solo, 36 assisted), 5 sacks, 1 forced fumble, 1 INT, 1 pass defended (Elon)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Devin Rutherford",
+      "position": "S",
+      "class": "Jr.",
+      "height": "5-11",
+      "weight": 180,
+      "route": "Missouri State → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (Chris Hummer)",
+          "url": "https://x.com/247SportsPortal/status/2134060344771535061"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "7 tackles (3 solo, 4 assisted)",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "7 tackles (7 solo, 0 assisted), 1 pass defended",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Davis Little",
+      "position": "K",
+      "class": "Jr.",
+      "height": "6-0",
+      "weight": 175,
+      "route": "South Alabama → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (Chris Hummer)",
+          "url": "https://x.com/247SportsPortal/status/2134054107014967569"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "9-of-12 field goals, long of 42, 31-of-33 extra points",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "1-of-1 field goals, long of 23, 13-of-15 extra points",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "0-of-1 field goals, 4-of-4 extra points",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "AJ Vinson",
+      "position": "OT",
+      "class": "Sr.",
+      "height": "6-5",
+      "weight": 305,
+      "route": "Louisiana Monroe → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@TransferPortal (On3 / Pete Nakos & Steve Wiltfong)",
+          "url": "https://x.com/TransferPortal/status/2134051948307579148"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "Starts unavailable. All-Sun Belt Honorable Mention (2026); Phil Steele & Athlon Sports Preseason All-Sun Belt First Team.",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "Started all 12 games on the offensive line.",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Jordan Williams",
+      "position": "LB",
+      "class": "Sr.",
+      "height": "6-2",
+      "weight": 230,
+      "route": "South Alabama → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (Chris Hummer)",
+          "url": "https://x.com/247SportsPortal/status/2134037081768734846"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "62 tackles (26 solo, 36 assisted), 2.5 sacks, 3 passes defended",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "1 tackle (0 solo, 1 assisted)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Joshua Daniel",
+      "position": "OL",
+      "class": "Jr.",
+      "height": "6-4",
+      "weight": 330,
+      "route": "Coastal Carolina → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal",
+          "url": "https://x.com/247SportsPortal/status/2134035425459392735"
+        }
+      ]
+    },
     {
       "name": "Jay Porter",
       "position": "WR",
@@ -17028,5 +17303,5 @@
       "title": "Kent State starting quarterback Dru Deshields and All-MAC receiver Wayne Harris plan to enter"
     }
   ],
-  "publishedAt": "2026-12-18T21:18:17.855Z"
+  "publishedAt": "2026-12-19T14:59:58.139Z"
 }
