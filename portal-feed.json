@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T11:15:00.000Z",
+  "updatedAt": "2026-12-25T21:10:00.000Z",
   "season": "2026–27",
   "schools": [
     {
@@ -285,6 +285,126 @@
     }
   ],
   "moves": [
+    {
+      "name": "William Hudlow",
+      "position": "P",
+      "class": "R-Jr.",
+      "height": "5-11",
+      "weight": 215,
+      "route": "Tulane → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@WilliamHudlow (player)",
+          "url": "https://x.com/WilliamHudlow/status/2136566880391647664"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "45 punts for 2,112 yards (46.9 avg, long 72, 13 inside 20)",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "1 punt for 34 yards (34.0 avg, long 34)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "CJ McBean",
+      "position": "S",
+      "class": "So.",
+      "height": "6-1",
+      "weight": 195,
+      "route": "New Mexico → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@Hayesfawcett3 (On3/Rivals)",
+          "url": "https://x.com/Hayesfawcett3/status/2136544758914752528"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "50 tackles (29 solo, 21 assisted), 1 sack, 1 INT (20 yards), 6 passes defended",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "40 tackles (25 solo, 15 assisted), 1 INT",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Devin Collier",
+      "position": "DB",
+      "class": "Jr.",
+      "height": "5-10",
+      "weight": 180,
+      "route": "Georgia Southern → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@DevinCollier9 (player)",
+          "url": "https://x.com/DevinCollier9/status/2136535939874787588"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "4 tackles (2 solo, 2 assisted)",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "23 tackles (16 solo, 7 assisted), 1 INT",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Phillip Gladney",
+      "position": "DB",
+      "class": "Jr.",
+      "height": "5-11",
+      "weight": 175,
+      "route": "Georgia Southern → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@gladney_phillip (player)",
+          "url": "https://x.com/gladney_phillip/status/2136136096186577400"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "7 tackles (4 solo, 3 assisted)",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "8 tackles (3 solo, 5 assisted), 1 pass defended",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
     {
       "name": "Chandler Covington",
       "position": "LB",
@@ -22992,5 +23112,6 @@
       "title": "Kent State starting quarterback Dru Deshields and All-MAC receiver Wayne Harris plan to enter"
     }
   ],
-  "publishedAt": "2026-12-25T11:14:44.941Z"
+  "publishedAt": "2026-12-25T21:10:36.289Z"
 }
+
