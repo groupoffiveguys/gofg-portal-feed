@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T21:12:00.000Z",
+  "updatedAt": "2026-12-25T11:15:00.000Z",
   "season": "2026–27",
   "schools": [
     {
@@ -285,6 +285,241 @@
     }
   ],
   "moves": [
+    {
+      "name": "Chandler Covington",
+      "position": "LB",
+      "class": "So.",
+      "height": "6-3",
+      "weight": 210,
+      "route": "Georgia State → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@ChandlerCoving2 (player)",
+          "url": "https://x.com/ChandlerCoving2/status/2136327664789295474"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "3 tackles (2 solo, 1 assisted)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "CamRon King",
+      "position": "WR",
+      "class": "Jr.",
+      "height": "6-0",
+      "weight": 200,
+      "route": "Georgia Southern → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal / Chris Hummer",
+          "url": "https://x.com/247SportsPortal/status/2136250038460264639"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "2 receptions for 30 yards, 0 TDs",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "1 reception for 6 yards, 0 TDs (Auburn)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Jaquari Lewis",
+      "position": "RB",
+      "class": "So.",
+      "height": "5-10",
+      "weight": 205,
+      "route": "App State → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@Hayesfawcett3 / On3",
+          "url": "https://x.com/Hayesfawcett3/status/2136247006536302960"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "161 rushes for 786 yards, 12 TDs; 15 receptions for 124 yards, 0 TDs",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "140 rushes for 618 yards, 6 TDs; 32 receptions for 192 yards, 0 TDs",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Marcellus Wilkerson",
+      "position": "S",
+      "class": "R-Sr.",
+      "height": "6-1",
+      "weight": 210,
+      "route": "UTSA → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@cellus27 (player)",
+          "url": "https://x.com/cellus27/status/2136241188223029611"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2025,
+            "line": "31 tackles (18 solo, 13 assisted), 1 sack, 1 forced fumble, 1 pass defended",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "10 tackles (8 solo, 2 assisted)",
+            "sources": []
+          },
+          {
+            "year": 2023,
+            "line": "15 tackles (9 solo, 6 assisted), 1 pass defended",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Brandon Tennison",
+      "position": "QB",
+      "class": "R-Jr.",
+      "height": "5-10",
+      "weight": 190,
+      "route": "UTSA → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@TennisonBrandon (player)",
+          "url": "https://x.com/TennisonBrandon/status/2136231521183051985"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "2-of-6 passing for 10 yards, 0 TDs, 0 INTs; 4 rushes for 9 yards, 0 TDs",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "20-of-34 passing for 199 yards, 2 TDs, 0 INTs; 13 rushes for 39 yards, 0 TDs",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Tyler Lawrence",
+      "position": "OT",
+      "class": "Sr.",
+      "height": "6-5",
+      "weight": 306,
+      "route": "New Mexico → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@max_olson (ESPN)",
+          "url": "https://x.com/max_olson/status/2136219467440857403"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "Starts unavailable; First-Team All-Mountain West (30 career starts at right tackle).",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "Started all 12 games at right tackle (787 snaps); Mountain West All-Academic.",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "Played in 6 games, starting 3 (Air Force).",
+            "sources": []
+          },
+          {
+            "year": 2023,
+            "line": "Did not see game action (Air Force).",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Jaymar Tasi",
+      "position": "OL",
+      "class": "So.",
+      "height": "6-2",
+      "weight": 308,
+      "route": "New Mexico → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@saumamao_t (player)",
+          "url": "https://x.com/saumamao_t/status/2136169022097883254"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "Starts unavailable.",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "Played in all 13 games with 6 starts (4 RG, 1 LG); Midseason FWAA Freshman All-America list; Mountain West All-Academic.",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Khrystian Washington",
+      "position": "DB",
+      "class": "Jr.",
+      "height": "6-0",
+      "weight": 182,
+      "route": "Western Kentucky → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "Topper Talk Podcast WKU Portal Tracker",
+          "url": "https://toppertalkpodcast.com/news/football/wku-football-transfer-portal-tracker"
+        }
+      ]
+    },
     {
       "name": "Gavin Gray",
       "position": "QB",
@@ -22757,5 +22992,5 @@
       "title": "Kent State starting quarterback Dru Deshields and All-MAC receiver Wayne Harris plan to enter"
     }
   ],
-  "publishedAt": "2026-12-24T21:12:04.651Z"
+  "publishedAt": "2026-12-25T11:14:44.941Z"
 }
