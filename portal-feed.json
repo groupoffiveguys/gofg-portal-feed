@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T21:10:00.000Z",
+  "updatedAt": "2026-12-26T15:00:00.000Z",
   "season": "2026–27",
   "schools": [
     {
@@ -285,6 +285,253 @@
     }
   ],
   "moves": [
+    {
+      "name": "Nikolas Alston",
+      "position": "DE",
+      "class": "R-Fr.",
+      "height": "6-3",
+      "weight": 270,
+      "route": "Tulane → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@NikolasAlston1 (player)",
+          "url": "https://x.com/NikolasAlston1/status/2136836080565432514"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "3 tackles (0 solo, 3 assisted)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": [
+          2025
+        ]
+      }
+    },
+    {
+      "name": "Marcus Downs",
+      "position": "DT",
+      "class": "Jr.",
+      "height": "6-5",
+      "weight": 285,
+      "route": "Georgia Southern → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@MarcusDowns8 (player)",
+          "url": "https://x.com/MarcusDowns8/status/2136824570665476364"
+        }
+      ],
+      "stats": {
+        "seasons": [],
+        "noRecordedStats": [
+          2026
+        ]
+      }
+    },
+    {
+      "name": "Bryce Dorsey",
+      "position": "WR",
+      "class": "R-So.",
+      "height": "5-10",
+      "weight": 186,
+      "route": "Memphis → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@BryceDorsey14 (player)",
+          "url": "https://x.com/BryceDorsey14/status/2136603577128997287"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "2 tackles (1 solo, 1 assisted)",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "8 receptions for 69 yards, 0 TDs; 1 tackle (1 solo)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": [
+          2024
+        ]
+      }
+    },
+    {
+      "name": "Evan Wysong",
+      "position": "WR",
+      "class": "Sr.",
+      "height": "5-9",
+      "weight": 171,
+      "route": "New Mexico → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@WysongEvan (player)",
+          "url": "https://x.com/WysongEvan/status/2136592458226266543"
+        }
+      ],
+      "stats": {
+        "seasons": [],
+        "noRecordedStats": [
+          2026,
+          2025,
+          2024,
+          2023
+        ]
+      }
+    },
+    {
+      "name": "DaJhon Hall",
+      "position": "DB",
+      "class": "R-Fr.",
+      "height": "5-11",
+      "weight": 170,
+      "route": "Fresno State → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@DajhonHall (player)",
+          "url": "https://x.com/DajhonHall/status/2136583917939601567"
+        }
+      ],
+      "stats": {
+        "seasons": [],
+        "noRecordedStats": [
+          2026,
+          2025
+        ]
+      }
+    },
+    {
+      "name": "Trevon Kinchen",
+      "position": "RB",
+      "class": "Sr.",
+      "height": "5-10",
+      "weight": 225,
+      "route": "ULM → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@TreKinch305 (player)",
+          "url": "https://x.com/TreKinch305/status/2136570144864550971"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "9 rushes for 25 yards, 0 TDs; 1 kickoff return for 0 yards",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "84 rushes for 568 yards, 8 TDs; 10 kickoff returns for 226 yards; 7 punt returns for 102 yards (Georgia Military College)",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "93 rushes for 512 yards, 11 TDs (Georgia Military College)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Bricen Brantley",
+      "position": "WR",
+      "class": "Jr.",
+      "height": "6-3",
+      "weight": 190,
+      "route": "Wyoming → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@BBrantley05 (player)",
+          "url": "https://x.com/BBrantley05/status/2136525511731843557"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "1 reception for 3 yards, 0 TDs",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "5 receptions for 33 yards, 0 TDs; 3 rushes for 14 yards, 0 TDs; 4 kickoff returns for 73 yards",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": [
+          2024,
+          2023
+        ]
+      }
+    },
+    {
+      "name": "Bre'Lan Mareus",
+      "position": "RB",
+      "class": "So.",
+      "height": "5-9",
+      "weight": 200,
+      "route": "Georgia Southern → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@BrelanMareus (player)",
+          "url": "https://x.com/BrelanMareus/status/2136370617440235963"
+        }
+      ],
+      "stats": {
+        "seasons": [],
+        "noRecordedStats": [
+          2026
+        ]
+      }
+    },
+    {
+      "name": "Cael Meisman",
+      "position": "WR",
+      "class": "Jr.",
+      "height": "6-4",
+      "weight": 215,
+      "route": "UTSA → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@CaelMeisman13 (player)",
+          "url": "https://x.com/CaelMeisman13/status/2136129396629184831"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2025,
+            "line": "39 receptions for 577 yards, 8 TDs (Victor Valley College)",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "48 receptions for 758 yards, 10 TDs (Victor Valley College)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": [
+          2026
+        ]
+      }
+    },
     {
       "name": "William Hudlow",
       "position": "P",
@@ -23112,6 +23359,6 @@
       "title": "Kent State starting quarterback Dru Deshields and All-MAC receiver Wayne Harris plan to enter"
     }
   ],
-  "publishedAt": "2026-12-25T21:10:36.289Z"
+  "publishedAt": "2026-12-26T15:00:00.982Z"
 }
 
