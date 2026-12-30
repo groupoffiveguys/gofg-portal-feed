@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T21:08:00.000Z",
+  "updatedAt": "2026-12-30T11:14:00.000Z",
   "season": "2026–27",
   "schools": [
     {
@@ -285,6 +285,296 @@
     }
   ],
   "moves": [
+    {
+      "name": "Jaxon Cherry",
+      "position": "DL",
+      "class": "Jr.",
+      "height": "6-1",
+      "weight": 265,
+      "route": "Central Michigan → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@TransferPortal (On3), rep tells Pete Nakos",
+          "url": "https://x.com/TransferPortal/status/2138107982143693039"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "39 tackles (12 solo, 27 assisted), 3 sacks, 1 forced fumble",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "20 tackles (8 solo, 12 assisted), 7 TFL, 5 sacks, 1 blocked kick (Iowa Western Community College)",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "13 tackles (11 solo, 2 assisted), 3 TFL, 1 sack, 1 forced fumble, 1 fumble recovery, 1 blocked kick (Iowa Western Community College)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Rodshaun Dorsey",
+      "position": "WR",
+      "class": "Sr.",
+      "height": "6-5",
+      "weight": 210,
+      "route": "Georgia State → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "Hayes Fawcett (On3), per his reps",
+          "url": "https://x.com/Hayesfawcett3/status/2138085311389540617"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "36 receptions for 666 yards, 11 TDs",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "40 receptions for 510 yards, 5 TDs; 1 kickoff return for 18 yards; 1 tackle (Erskine)",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "39 receptions for 408 yards, 5 TDs (Erskine)",
+            "sources": []
+          },
+          {
+            "year": 2023,
+            "line": "Did not see game action due to injury (Erskine).",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Jalen Thomeson",
+      "position": "S",
+      "class": "Sr.",
+      "height": "5-11",
+      "weight": 193,
+      "route": "San Diego State → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@TransferPortal (On3), agency tells Hayes Fawcett",
+          "url": "https://x.com/TransferPortal/status/2138079147008122945"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "24 tackles (12 solo, 12 assisted), 1 pass defended",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "86 tackles (42 solo, 44 assisted), 7 TFL, 1 forced fumble, 1 fumble recovery, 1 interception, 1 pass defended (Ohio)",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "21 tackles (10 solo, 11 assisted), 1 TFL (Ohio)",
+            "sources": []
+          },
+          {
+            "year": 2023,
+            "line": "6 tackles (2 solo, 4 assisted) (Ohio)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Jack Hood",
+      "position": "OL",
+      "class": "R-So.",
+      "height": "6-5",
+      "weight": 295,
+      "route": "Tulsa → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "247Sports Portal, rep tells Chris Hummer",
+          "url": "https://x.com/247SportsPortal/status/2138077796467421616"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "Starts unavailable.",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "0 starts (did not see game action)",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "Starts unavailable (ETSU).",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "DJ Geth",
+      "position": "OL",
+      "class": "Sr.",
+      "height": "6-3",
+      "weight": 295,
+      "route": "Liberty → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@TransferPortal (On3), rep tells Pete Nakos & Wesley Alexander",
+          "url": "https://x.com/TransferPortal/status/2138048041919910396"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "Starts unavailable; Conference USA Preseason Player Watch List; CUSA Offensive Lineman of the Week (Sept. 28, Oct. 12, Nov. 23); 2027 Shriners Children's 1000 Watch List",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "12 starts; Conference USA Preseason Player Watch List",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "2 starts",
+            "sources": []
+          },
+          {
+            "year": 2023,
+            "line": "Redshirted (North Carolina).",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "LJ Green",
+      "position": "CB",
+      "class": "R-Jr.",
+      "height": "5-10",
+      "weight": 172,
+      "route": "Tulane → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@TransferPortal (On3 / Hayes Fawcett)",
+          "url": "https://x.com/TransferPortal/status/2138044137526190552"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "6 tackles (5 solo, 1 assisted), 1 pass defended",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "15 tackles (12 solo, 3 assisted), 2 passes defended",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "27 tackles (14 solo, 13 assisted), 2 TFL, 2 interceptions (49 yards), 6 passes defended (Troy)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "K'Vion Thunderbird",
+      "position": "LB",
+      "class": "Jr.",
+      "height": "6-0",
+      "weight": 235,
+      "route": "Fresno State → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "Hayes Fawcett (On3), he tells On3",
+          "url": "https://x.com/Hayesfawcett3/status/2138036140636815609"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "93 tackles (41 solo, 52 assisted), 2 sacks, 3 passes defended",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "32 tackles (13 solo, 19 assisted), 2 interceptions (59 yards, 1 TD), 3 passes defended",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "4 tackles (2 solo, 2 assisted), 1 sack (Arizona State)",
+            "sources": []
+          },
+          {
+            "year": 2023,
+            "line": "1 tackle (1 solo, 0 assisted) (Arizona State)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Isaiah Butler-Tanner",
+      "position": "TE",
+      "class": "R-Fr.",
+      "height": "6-6",
+      "weight": 265,
+      "route": "UTSA → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@TransferPortal (On3 / Hayes Fawcett)",
+          "url": "https://x.com/TransferPortal/status/2138023024951431551"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "9 receptions for 96 yards, 2 TDs",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
     {
       "name": "Chandler Telfaire",
       "position": "OL",
@@ -27367,5 +27657,5 @@
       "title": "Kent State starting quarterback Dru Deshields and All-MAC receiver Wayne Harris plan to enter"
     }
   ],
-  "publishedAt": "2026-12-29T21:09:10Z"
+  "publishedAt": "2026-12-30T11:18:27Z"
 }
