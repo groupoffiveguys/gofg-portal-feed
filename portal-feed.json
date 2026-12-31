@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T21:08:00.000Z",
+  "updatedAt": "2026-12-31T11:11:00.000Z",
   "season": "2026–27",
   "schools": [
     {
@@ -285,6 +285,626 @@
     }
   ],
   "moves": [
+    {
+      "name": "Jesse Sears",
+      "position": "OL",
+      "class": "Fr.",
+      "height": "6-2",
+      "weight": 315,
+      "route": "James Madison → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@JesseG_73 (Jesse Sears, player)",
+          "url": "https://x.com/JesseG_73/status/2138466972585062751"
+        }
+      ]
+    },
+    {
+      "name": "Mauricio Hinds",
+      "position": "OL",
+      "class": "Jr.",
+      "height": "6-5",
+      "weight": 305,
+      "route": "Florida Atlantic → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (247Sports), per Chris Hummer",
+          "url": "https://x.com/247SportsPortal/status/2138458758640488871"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "Starts unavailable.",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "Started at right guard (count unavailable); moved to left guard.",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "0 starts (did not see game action; redshirted).",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Reed Chandley",
+      "position": "P",
+      "class": "Jr.",
+      "height": "6-1",
+      "weight": 205,
+      "route": "Florida Atlantic → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@TransferPortal (On3), per Pete Nakos",
+          "url": "https://x.com/TransferPortal/status/2138453062368776564"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "40 punts for 1,687 yards (42.2 avg, long 63)",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "54 punts for 2,474 yards (45.8 avg, long 62) (Georgia State)",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "64 punts for 2,865 yards (44.8 avg, long 73); 0-of-1 FGs (0.0%), 1-of-1 XPs, 1 point (Houston Christian)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Emilio Duran",
+      "position": "P",
+      "class": "Sr.",
+      "height": "6-0",
+      "weight": 200,
+      "route": "Toledo → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@EmilioDuran2023 (Emilio Duran, player)",
+          "url": "https://x.com/EmilioDuran2023/status/2138451749224518100"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2025,
+            "line": "60 punts for 2,438 yards (40.6 avg, long 55)",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "60 punts for 2,475 yards (41.3 avg, long 70)",
+            "sources": []
+          },
+          {
+            "year": 2023,
+            "line": "53 punts for 2,003 yards (37.8 avg, long 69)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Isaac Sikes-Rasby",
+      "position": "OT",
+      "class": "So.",
+      "height": "6-5",
+      "weight": 300,
+      "route": "Charlotte → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@IsaacSikesRasby (Isaac Sikes-Rasby, player)",
+          "url": "https://x.com/IsaacSikesRasby/status/2138443365737996381"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "Starts unavailable.",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "0 starts (did not see game action; redshirted).",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Cameron Smith",
+      "position": "K",
+      "class": "Jr.",
+      "height": "5-11",
+      "weight": 175,
+      "route": "Oregon State → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@CameronKicks (Cameron Smith, player)",
+          "url": "https://x.com/CameronKicks/status/2138441702625116538"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2025,
+            "line": "0-of-1 FGs (0.0%), 1-of-1 XPs, 1 point",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Jakevian Rodgers",
+      "position": "CB",
+      "class": "R-Jr.",
+      "height": "6-1",
+      "weight": 165,
+      "route": "UTSA → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (247Sports)",
+          "url": "https://x.com/247SportsPortal/status/2138440219963670833"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "8 tackles (6 solo, 2 assisted)",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "23 tackles (15 solo, 8 assisted), 1 forced fumble, 4 passes defended",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "3 tackles (2 solo, 1 assisted), 1 interception",
+            "sources": []
+          },
+          {
+            "year": 2023,
+            "line": "1 tackle (1 solo, 0 assisted)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Cam Bates",
+      "position": "WR",
+      "class": "Jr.",
+      "height": "5-10",
+      "weight": 180,
+      "route": "Boise State → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@TransferPortal (On3)",
+          "url": "https://x.com/TransferPortal/status/2138435624587657646"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "17 receptions for 120 yards, 3 TDs; 1 tackle (1 solo, 0 assisted); 4 punt returns for 59 yards, 1 TD; 1 kickoff return for 19 yards",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "17 receptions for 302 yards, 1 TD; 6 rushes for 78 yards, 2 TDs; 1-of-1 passing (100.0%) for 15 yards, 0 TDs, 0 INTs; 2 tackles (1 solo, 1 assisted)",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "9 receptions for 67 yards, 0 TDs; 4 rushes for 43 yards, 1 TD; 3 kickoff returns for 76 yards",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Jonathan Gould",
+      "position": "OL",
+      "class": "R-Fr.",
+      "height": "6-5",
+      "weight": 270,
+      "route": "Akron → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (247Sports), per Chris Hummer",
+          "url": "https://x.com/247SportsPortal/status/2138434523100754258"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "Starts unavailable.",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "Starts unavailable.",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Gavin Marks",
+      "position": "C",
+      "class": "So.",
+      "height": "6-3",
+      "weight": 297,
+      "route": "Tulane → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@PeteNakos (Pete Nakos, On3)",
+          "url": "https://x.com/PeteNakos/status/2138428441150013489"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "Starts unavailable.",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "10 starts at center; FCS Freshman All-American; Southern Conference All-Freshman Team (Mercer)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Brandon Young Jr.",
+      "position": "TE",
+      "class": "Jr.",
+      "height": "6-7",
+      "weight": 240,
+      "route": "UTSA → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@TransferPortal (On3), per Hayes Fawcett",
+          "url": "https://x.com/TransferPortal/status/2138426489787842666"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "29 receptions for 338 yards, 3 TDs; 3 rushes for 4 yards, 0 TDs; 1 tackle (1 solo, 0 assisted)",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "2 receptions for 10 yards, 1 TD; 2 kickoff returns for 1 yard (North Texas)",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "3 receptions for 7 yards, 0 TDs; 1 kickoff return for 15 yards (North Texas)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Jack Wagner",
+      "position": "OL",
+      "class": "So.",
+      "height": "6-3",
+      "weight": 295,
+      "route": "Oregon State → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (247Sports), per Chris Hummer",
+          "url": "https://x.com/247SportsPortal/status/2138424868148289556"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "Starts unavailable.",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "0 starts (did not play).",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "0 starts (did not play; redshirted).",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Dylan Williams",
+      "position": "WR",
+      "class": "Jr.",
+      "height": "6-1",
+      "weight": 210,
+      "route": "James Madison → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@dylanw2024 (Dylan Williams, player)",
+          "url": "https://x.com/dylanw2024/status/2138422681418744007"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2024,
+            "line": "7 receptions for 62 yards, 2 TDs",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "TJ West",
+      "position": "WR",
+      "class": "R-Jr.",
+      "height": "6-2",
+      "weight": 200,
+      "route": "UTSA → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (247Sports), per Chris Hummer",
+          "url": "https://x.com/247SportsPortal/status/2138416367552618774"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "8 receptions for 88 yards, 0 TDs; 2 tackles (2 solo, 0 assisted)",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "3 receptions for 24 yards, 0 TDs (Texas Tech)",
+            "sources": []
+          },
+          {
+            "year": 2023,
+            "line": "Redshirted (Texas Tech).",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Solomon Davis",
+      "position": "S",
+      "class": "Jr.",
+      "height": "6-0",
+      "weight": 205,
+      "route": "San Diego State → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@TransferPortal (On3), per Pete Nakos",
+          "url": "https://x.com/TransferPortal/status/2138404661556097139"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2025,
+            "line": "6 tackles (3 solo, 3 assisted), 0.5 sack (Oregon)",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "3 tackles (0 solo, 3 assisted) (Oregon)",
+            "sources": []
+          },
+          {
+            "year": 2023,
+            "line": "Redshirted (Oregon).",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Nasir Newkirk",
+      "position": "WR",
+      "class": "So.",
+      "height": "6-2",
+      "weight": 185,
+      "route": "Liberty → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@NasNewkirk (Nasir Newkirk, player)",
+          "url": "https://x.com/NasNewkirk/status/2138395019555766747"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "1 reception for 10 yards, 0 TDs",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Jamal Miles",
+      "position": "CB",
+      "class": "Sr.",
+      "height": "6-0",
+      "weight": 180,
+      "route": "Liberty → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@andrewtsimonson (Andrew Simonson, Shelby County Reporter sports editor)",
+          "url": "https://x.com/andrewtsimonson/status/2138393944291508493"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "4 tackles (1 solo, 3 assisted), 1 pass defended",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "3 tackles (1 solo, 2 assisted)",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "1 tackle (1 solo, 0 assisted), 1 pass defended",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Rafael Terrero Jr.",
+      "position": "LB",
+      "class": "R-Fr.",
+      "height": "6-3",
+      "weight": 220,
+      "route": "Kent State → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (247Sports), per Chris Hummer",
+          "url": "https://x.com/247SportsPortal/status/2138393835000525060"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "20 tackles (11 solo, 9 assisted), 1 forced fumble, 1 interception (63 yards, 1 TD)",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "1 tackle (1 solo, 0 assisted)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Jack James",
+      "position": "QB",
+      "class": "So.",
+      "height": "6-0",
+      "weight": 208,
+      "route": "Troy → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@_jackjames9 (Jack James, player)",
+          "url": "https://x.com/_jackjames9/status/2138390955124552132"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2025,
+            "line": "1 carry for -9 yards, 0 TDs",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Gabe Daniels",
+      "position": "WR",
+      "class": "So.",
+      "height": "6-2",
+      "weight": 190,
+      "route": "Tulane → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@thegabedaniels (Gabe Daniels, player)",
+          "url": "https://x.com/thegabedaniels/status/2138375204976128060"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "1 reception for 2 yards, 0 TDs",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "2 receptions for 29 yards, 1 TD; 1 tackle (1 solo, 0 assisted) (Syracuse)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
     {
       "name": "E'zaiah Shine",
       "position": "CB",
@@ -6892,7 +7512,17 @@
           "name": "@BRouillier07 (player)",
           "url": "https://x.com/BRouillier07/status/2135970160590885292"
         }
-      ]
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2024,
+            "line": "Redshirted.",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
     },
     {
       "name": "Ishmael Gibbs",
@@ -7448,6 +8078,7 @@
     {
       "name": "Andrew Rheubottom Jr.",
       "position": "DT",
+      "class": "Sr.",
       "height": "6-0",
       "weight": 285,
       "route": "Boise State → Destination pending",
@@ -13307,6 +13938,7 @@
     {
       "name": "Aiden Britton",
       "position": "LB",
+      "class": "Jr.",
       "height": "5-11",
       "weight": 215,
       "route": "Temple → Destination pending",
@@ -21176,6 +21808,7 @@
     {
       "name": "Davier Bishop",
       "position": "DL",
+      "class": "Sr.",
       "height": "6-5",
       "weight": 260,
       "route": "Temple → Destination pending",
@@ -28586,5 +29219,5 @@
       "title": "Kent State starting quarterback Dru Deshields and All-MAC receiver Wayne Harris plan to enter"
     }
   ],
-  "publishedAt": "2026-12-30T21:09:18Z"
+  "publishedAt": "2026-12-31T11:12:04Z"
 }
