@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T11:11:00.000Z",
+  "updatedAt": "2026-12-31T21:09:00.000Z",
   "season": "2026–27",
   "schools": [
     {
@@ -285,6 +285,966 @@
     }
   ],
   "moves": [
+    {
+      "name": "Luke Sandy",
+      "position": "OL",
+      "class": "Sr.",
+      "height": "6-2",
+      "weight": 310,
+      "route": "Charlotte → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@TransferPortal (On3), per Pete Nakos",
+          "url": "https://x.com/TransferPortal/status/2138735970115858795"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "Starts unavailable.",
+            "sources": []
+          },
+          {
+            "year": 2023,
+            "line": "3 starts (Wyoming).",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Aiden Benton",
+      "position": "DE",
+      "class": "Sr.",
+      "height": "6-2",
+      "weight": 250,
+      "route": "App State → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (reporting: @chris_hummer)",
+          "url": "https://x.com/247SportsPortal/status/2138732896806404469"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "20 tackles (8 solo, 12 assisted), 1 forced fumble, 1 pass defended",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "41 tackles (15 solo, 26 assisted), 3.5 sacks, 2 forced fumbles",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Cincear Lewis",
+      "position": "LB",
+      "class": "Gr.",
+      "height": "6-2",
+      "weight": 222,
+      "route": "Ball State → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@TransferPortal (On3), per Pete Nakos",
+          "url": "https://x.com/TransferPortal/status/2138726920917246222"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "53 tackles (21 solo, 32 assisted), 1 pass defended",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "10 tackles (4 solo, 6 assisted) (Cincinnati)",
+            "sources": []
+          },
+          {
+            "year": 2022,
+            "line": "1 tackle (0 solo, 1 assisted) (Cincinnati)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Darius Copeland",
+      "position": "WR",
+      "class": "Sr.",
+      "height": "6-0",
+      "weight": 195,
+      "route": "Liberty → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@TransferPortal (On3), per Pete Nakos",
+          "url": "https://x.com/TransferPortal/status/2138725018100019595"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "28 receptions for 437 yards, 2 TDs; 10 rushes for 49 yards, 0 TDs; 1 punt return for -1 yards",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "1 reception for -1 yards, 0 TDs; 1 rush for 6 yards, 0 TDs",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "5 receptions for 38 yards, 0 TDs; 1 rush for 7 yards, 0 TDs",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Alex Poholik",
+      "position": "C",
+      "class": "R-So.",
+      "height": "6-2",
+      "weight": 300,
+      "route": "Western Michigan → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@TransferPortal (On3), per Steve Wiltfong and Pete Nakos",
+          "url": "https://x.com/TransferPortal/status/2138724141155193231"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "Starts unavailable.",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Frankie Edwards III",
+      "position": "CB",
+      "class": "Jr.",
+      "height": "5-10",
+      "weight": 178,
+      "route": "New Mexico → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@chris_hummer (247Sports)",
+          "url": "https://x.com/chris_hummer/status/2138720821191282950"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "27 tackles (13 solo, 14 assisted), 2 interceptions (25 yards), 3 passes defended",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "47 tackles (29 solo, 18 assisted)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Kaleb Artis",
+      "position": "DT",
+      "class": "Sr.",
+      "height": "6-4",
+      "weight": 315,
+      "route": "Temple → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (reporting: @mzenitz)",
+          "url": "https://x.com/247SportsPortal/status/2138718530153369623"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "14 tackles (3 solo, 11 assisted)",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "4 tackles (2 solo, 2 assisted) (Penn State)",
+            "sources": []
+          },
+          {
+            "year": 2023,
+            "line": "3 tackles (0 solo, 3 assisted) (Penn State)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Brady Tillman III",
+      "position": "RB",
+      "class": "Sr.",
+      "height": "6-0",
+      "weight": 190,
+      "route": "Florida Atlantic → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (reporting: @mzenitz)",
+          "url": "https://x.com/247SportsPortal/status/2138717190098751654"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "8 receptions for 25 yards, 0 TDs; 54 carries for 228 yards, 2 TDs",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Evan McClure",
+      "position": "OL",
+      "class": "R-So.",
+      "height": "6-4",
+      "weight": 310,
+      "route": "Tulsa → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (reporting: @chris_hummer)",
+          "url": "https://x.com/247SportsPortal/status/2138716711553466692"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "Starts unavailable.",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Jayden Thomas",
+      "position": "C",
+      "class": "Jr.",
+      "height": "6-4",
+      "weight": 305,
+      "route": "App State → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (reporting: @chris_hummer)",
+          "url": "https://x.com/247SportsPortal/status/2138706273533407573"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "Starts unavailable.",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Scottre Humphrey",
+      "position": "RB",
+      "class": "Sr.",
+      "height": "5-10",
+      "weight": 215,
+      "route": "New Mexico → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@mzenitz (CBS Sports)",
+          "url": "https://x.com/mzenitz/status/2138702692629332322"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "2 receptions for 19 yards, 0 TDs; 151 carries for 766 yards, 14 TDs",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "3 receptions for 22 yards, 1 TD; 77 carries for 349 yards, 5 TDs",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "199 carries for 1,386 yards, 16 TDs (Montana State)",
+            "sources": []
+          },
+          {
+            "year": 2023,
+            "line": "4 receptions for 104 yards, 1 TD; 54 carries for 433 yards, 8 TDs (Montana State)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Kyden Barker",
+      "position": "QB",
+      "class": "Fr.",
+      "height": "6-1",
+      "weight": 215,
+      "route": "Tulsa → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (reporting: @chris_hummer)",
+          "url": "https://x.com/247SportsPortal/status/2138697155724378274"
+        }
+      ]
+    },
+    {
+      "name": "Ian Mayes",
+      "position": "OG",
+      "class": "So.",
+      "height": "6-3",
+      "weight": 300,
+      "route": "Tulsa → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (reporting: @mzenitz)",
+          "url": "https://x.com/247SportsPortal/status/2138694144021196899"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "Starts unavailable.",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "4 starts.",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Gavin Spillers",
+      "position": "TE",
+      "class": "Jr.",
+      "height": "6-3",
+      "weight": 250,
+      "route": "Central Michigan → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@TransferPortal (On3), per Pete Nakos",
+          "url": "https://x.com/TransferPortal/status/2138691738533540218"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "3 receptions for 27 yards, 1 TD",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Kaden Robnett",
+      "position": "C",
+      "class": "Sr.",
+      "height": "6-2",
+      "weight": 302,
+      "route": "New Mexico → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@mzenitz (CBS Sports)",
+          "url": "https://x.com/mzenitz/status/2138689815856214344"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "Starts unavailable.",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "13 starts at center.",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "2 starts (Idaho).",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Cornell Hatcher Jr.",
+      "position": "RB",
+      "class": "So.",
+      "height": "6-0",
+      "weight": 210,
+      "route": "Oregon State → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (reporting: @mzenitz, @chris_hummer)",
+          "url": "https://x.com/247SportsPortal/status/2138689012139545080"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "3 receptions for 19 yards, 0 TDs; 70 carries for 384 yards, 7 TDs",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "5 receptions for 17 yards, 1 TD; 52 carries for 292 yards, 2 TDs; 2 kickoff returns for 34 yards",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Ahmed Tounkara",
+      "position": "DT",
+      "class": "R-So.",
+      "height": "6-0",
+      "weight": 292,
+      "route": "Western Michigan → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (reporting: @chris_hummer)",
+          "url": "https://x.com/247SportsPortal/status/2138688722568884433"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "41 tackles (17 solo, 24 assisted), 2 sacks, 2 passes defended",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Mychal Yharbrough",
+      "position": "CB",
+      "class": "Sr.",
+      "height": "6-2",
+      "weight": 199,
+      "route": "Miami (OH) → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (reporting: @chris_hummer)",
+          "url": "https://x.com/247SportsPortal/status/2138687087448637728"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "35 tackles (21 solo, 14 assisted), 3 passes defended",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "47 tackles (38 solo, 9 assisted), 4 passes defended",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "23 tackles (13 solo, 10 assisted), 1 forced fumble, 2 passes defended",
+            "sources": []
+          },
+          {
+            "year": 2023,
+            "line": "4 tackles (3 solo, 1 assisted)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Guzzy Kayed",
+      "position": "OL",
+      "class": "Jr.",
+      "height": "6-3",
+      "weight": 316,
+      "route": "Eastern Michigan → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@TransferPortal (On3), per Pete Nakos",
+          "url": "https://x.com/TransferPortal/status/2138685897306419358"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "Starts unavailable.",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Manasse Itete",
+      "position": "OT",
+      "class": "Jr.",
+      "height": "6-5",
+      "weight": 308,
+      "route": "Arkansas State → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@mzenitz (CBS Sports)",
+          "url": "https://x.com/mzenitz/status/2138685218810745285"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "11 starts on the offensive line.",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Rico Bond",
+      "position": "WR",
+      "class": "So.",
+      "height": "6-1",
+      "weight": 177,
+      "route": "Toledo → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@TransferPortal (On3), per Pete Nakos",
+          "url": "https://x.com/TransferPortal/status/2138684386698494419"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "12 receptions for 191 yards, 1 TD",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "60 receptions for 694 yards, 6 TDs; 1 rush for -1 yards, 0 TDs; 1 tackle (1 solo, 0 assisted); 3 punt returns for 7 yards; 3 kickoff returns for 44 yards (Lindenwood)",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "2 receptions for 6 yards, 0 TDs; 4 punt returns for 65 yards (Lindenwood)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Kieran Davis",
+      "position": "EDGE",
+      "class": "Sr.",
+      "height": "6-2",
+      "weight": 253,
+      "route": "East Carolina → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@chris_hummer (247Sports)",
+          "url": "https://x.com/chris_hummer/status/2138680811347935337"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "34 tackles (14 solo, 20 assisted), 3 sacks, 1 forced fumble, 2 passes defended",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "21 tackles (8 solo, 13 assisted), 2 sacks, 2 forced fumbles; 1 reception for 17 yards, 0 TDs; 2 kickoff returns for 0 yards",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "6 tackles (1 solo, 5 assisted)",
+            "sources": []
+          },
+          {
+            "year": 2023,
+            "line": "1 tackle (1 solo, 0 assisted)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Maguire Gasperson",
+      "position": "QB",
+      "class": "Fr.",
+      "height": "6-0",
+      "weight": 200,
+      "route": "UTSA → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (reporting: @chris_hummer)",
+          "url": "https://x.com/247SportsPortal/status/2138680743010164825"
+        }
+      ]
+    },
+    {
+      "name": "Naseri Danielson",
+      "position": "LB",
+      "class": "R-Jr.",
+      "height": "6-0",
+      "weight": 220,
+      "route": "San Jose State → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@TransferPortal (On3), per Pete Nakos",
+          "url": "https://x.com/TransferPortal/status/2138674174013091898"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "95 tackles (45 solo, 50 assisted), 1 sack, 1 interception (6 yards), 2 passes defended",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "13 tackles (5 solo, 8 assisted)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Cam East",
+      "position": "OT",
+      "class": "R-Sr.",
+      "height": "6-8",
+      "weight": 330,
+      "route": "Tulsa → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@mzenitz (CBS Sports)",
+          "url": "https://x.com/mzenitz/status/2138671795821514952"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "Starts unavailable.",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "JJ Kohl",
+      "position": "QB",
+      "class": "R-Jr.",
+      "height": "6-7",
+      "weight": 250,
+      "route": "FIU → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@PeteNakos (On3)",
+          "url": "https://x.com/PeteNakos/status/2138669940907687983"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "244-of-389 passing (62.7%) for 2,817 yards, 16 TDs, 14 INTs; 58 carries for 128 yards, 2 TDs; 1 reception for 19 yards, 1 TD; 2 tackles (2 solo, 0 assisted)",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "133-of-216 passing (61.6%) for 1,465 yards, 12 TDs, 2 INTs; 30 carries for 50 yards, 1 TD (App State)",
+            "sources": []
+          },
+          {
+            "year": 2023,
+            "line": "9-of-11 passing (81.8%) for 23 yards, 0 TDs, 0 INTs; 6 carries for 32 yards, 0 TDs (Iowa State)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Deshawn Purdie",
+      "position": "QB",
+      "class": "Jr.",
+      "height": "6-4",
+      "weight": 228,
+      "route": "Liberty → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@PeteNakos (On3)",
+          "url": "https://x.com/PeteNakos/status/2138664235961917677"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "189-of-303 passing (62.4%) for 2,735 yards, 18 TDs, 2 INTs; 94 carries for 423 yards, 3 TDs",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "41-of-82 passing (50.0%) for 618 yards, 6 TDs, 3 INTs; 11 carries for -11 yards, 0 TDs; 1 tackle (1 solo, 0 assisted) (Wake Forest)",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "100-of-200 passing (50.0%) for 1,802 yards, 10 TDs, 6 INTs; 41 carries for -130 yards, 1 TD (Charlotte)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Shakai Woods",
+      "position": "DT",
+      "class": "Sr.",
+      "height": "6-0",
+      "weight": 305,
+      "route": "Arkansas State → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (reporting: @chris_hummer, @mzenitz)",
+          "url": "https://x.com/247SportsPortal/status/2138659364265140404"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "30 tackles (16 solo, 14 assisted), 1 sack",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "50 tackles (21 solo, 29 assisted), 2.5 sacks, 1 pass defended (Middle Tennessee)",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "42 tackles (20 solo, 22 assisted), 1 sack (Middle Tennessee)",
+            "sources": []
+          },
+          {
+            "year": 2023,
+            "line": "1 tackle (0 solo, 1 assisted) (Middle Tennessee)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Bryson Hammer",
+      "position": "WR",
+      "class": "Jr.",
+      "height": "5-11",
+      "weight": 180,
+      "route": "Toledo → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@chris_hummer (247Sports)",
+          "url": "https://x.com/chris_hummer/status/2138658486976118815"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "45 receptions for 640 yards, 3 TDs; 1 rush for -8 yards, 0 TDs; 17 punt returns for 164 yards; 15 kickoff returns for 335 yards",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "3 receptions for 41 yards, 0 TDs; 30 punt returns for 362 yards; 3 kickoff returns for 97 yards",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "25 punt returns for 256 yards",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "AJ Graham",
+      "position": "DB",
+      "class": "So.",
+      "height": "6-1",
+      "weight": 205,
+      "route": "Delaware → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (reporting: @chris_hummer)",
+          "url": "https://x.com/247SportsPortal/status/2138645394800205958"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "26 tackles (14 solo, 12 assisted), 1 interception (18 yards), 2 passes defended",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "1 tackle (0 solo, 1 assisted)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Terry Simmons Jr.",
+      "position": "DT",
+      "class": "R-Jr.",
+      "height": "6-2",
+      "weight": 320,
+      "route": "USF → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (reporting: @chris_hummer, @mzenitz)",
+          "url": "https://x.com/247SportsPortal/status/2138641810645811669"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "11 tackles (2 solo, 9 assisted), 1 forced fumble",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "1 tackle (1 solo, 0 assisted) (Duke)",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "King Phillips",
+      "position": "WR",
+      "class": "Jr.",
+      "height": "6-1",
+      "weight": 190,
+      "route": "Georgia Southern → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (reporting: @chris_hummer)",
+          "url": "https://x.com/247SportsPortal/status/2138640165996286140"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "1 reception for 5 yards, 0 TDs",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
     {
       "name": "Jesse Sears",
       "position": "OL",
@@ -29219,5 +30179,5 @@
       "title": "Kent State starting quarterback Dru Deshields and All-MAC receiver Wayne Harris plan to enter"
     }
   ],
-  "publishedAt": "2026-12-31T11:12:04Z"
+  "publishedAt": "2026-12-31T21:09:43Z"
 }
