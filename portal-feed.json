@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T11:17:00.000Z",
+  "updatedAt": "2027-01-01T17:25:00.000Z",
   "season": "2026–27",
   "schools": [
     {
@@ -285,6 +285,251 @@
     }
   ],
   "moves": [
+    {
+      "name": "Brad Jackson",
+      "position": "QB",
+      "class": "R-So.",
+      "height": "6-0",
+      "weight": 197,
+      "route": "Texas State → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "ESPN (Max Olson)",
+          "url": "https://www.espn.com/college-football/story/_/id/50938071/texas-state-qb-brad-jackson-enter-transfer-portal"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "251-of-372 passing for 3,208 yards, 27 TDs, 7 INTs; 139 rushes for 837 yards, 11 TDs",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "251-of-352 passing for 3,224 yards, 21 TDs, 7 INTs; 174 rushes for 744 yards, 17 TDs",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "8-of-15 passing for 118 yards, 1 TD, 0 INTs; 22 rushes for 164 yards, 4 TDs",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Kevin Kabasele",
+      "position": "S",
+      "class": "Jr.",
+      "height": "5-11",
+      "weight": 197,
+      "route": "James Madison → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@TommyGurganous (The Breeze Sports)",
+          "url": "https://x.com/TommyGurganous/status/2139046371197923361"
+        }
+      ],
+      "stats": {
+        "seasons": [],
+        "noRecordedStats": [
+          2024,
+          2025,
+          2026
+        ]
+      }
+    },
+    {
+      "name": "Taylor Bradshaw",
+      "position": "WR",
+      "class": "Sr.",
+      "height": "6-0",
+      "weight": 185,
+      "route": "Georgia Southern → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@TransferPortal (On3), per Pete Nakos",
+          "url": "https://x.com/TransferPortal/status/2139043677771104342"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "11 receptions for 84 yards, 1 TD; 4 rushes for 7 yards, 0 TDs; 1-of-1 passing for 32 yards, 0 TDs, 0 INTs; 2 tackles",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "16 receptions for 131 yards, 1 TD; 1 rush for 8 yards, 0 TDs; 9 tackles",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "line": "1 reception for 31 yards, 0 TDs",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Tyler Brumfield",
+      "position": "OT",
+      "class": "Sr.",
+      "height": "6-6",
+      "weight": 305,
+      "route": "Eastern Michigan → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (247Sports / Chris Hummer)",
+          "url": "https://x.com/247SportsPortal/status/2139043345020379212"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "Starts unavailable.",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "EahJay McAdams",
+      "position": "LB",
+      "class": "R-Fr.",
+      "height": "6-1",
+      "weight": 216,
+      "route": "Marshall → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@EahJayMcAdams (player)",
+          "url": "https://x.com/EahJayMcAdams/status/2139022667533451615"
+        }
+      ],
+      "stats": {
+        "seasons": [],
+        "noRecordedStats": [
+          2026
+        ]
+      }
+    },
+    {
+      "name": "Lincoln Petitjean",
+      "position": "LS",
+      "class": "Fr.",
+      "height": "6-0",
+      "weight": 225,
+      "route": "Texas State → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@Lincolnp67 (player)",
+          "url": "https://x.com/Lincolnp67/status/2139021401390809531"
+        }
+      ],
+      "stats": {
+        "seasons": [],
+        "noRecordedStats": [
+          2026
+        ]
+      }
+    },
+    {
+      "name": "Dwayne Early Jr.",
+      "position": "WR",
+      "class": "So.",
+      "height": "6-4",
+      "weight": 200,
+      "route": "Buffalo → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@dearly2406 (player)",
+          "url": "https://x.com/dearly2406/status/2139014323251154956"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "24 receptions for 339 yards, 0 TDs; 2 tackles",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Dillon Lorick",
+      "position": "WR",
+      "class": "Jr.",
+      "height": "6-1",
+      "weight": 200,
+      "route": "East Carolina → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (247Sports / Chris Hummer)",
+          "url": "https://x.com/247SportsPortal/status/2139009373787640201"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "5 receptions for 96 yards, 0 TDs",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "2 receptions for 23 yards, 1 TD",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
+    {
+      "name": "Sean Patrick",
+      "position": "RB",
+      "class": "R-So.",
+      "height": "5-11",
+      "weight": 180,
+      "route": "Akron → Destination pending",
+      "status": "Plans to enter",
+      "sources": [
+        {
+          "name": "@247SportsPortal (247Sports / Chris Hummer)",
+          "url": "https://x.com/247SportsPortal/status/2138993926321156346"
+        }
+      ],
+      "stats": {
+        "seasons": [
+          {
+            "year": 2026,
+            "line": "55 rushes for 310 yards, 0 TDs; 12 receptions for 98 yards, 1 TD; 8 punt returns for 50 yards; 6 kickoff returns for 79 yards",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "line": "69 rushes for 274 yards, 1 TD; 11 receptions for 136 yards, 0 TDs; 8 punt returns for 43 yards; 1 kickoff return for 7 yards",
+            "sources": []
+          }
+        ],
+        "noRecordedStats": []
+      }
+    },
     {
       "name": "Elijah Lucas",
       "position": "WR",
@@ -30996,5 +31241,5 @@
       "title": "Kent State starting quarterback Dru Deshields and All-MAC receiver Wayne Harris plan to enter"
     }
   ],
-  "publishedAt": "2027-01-01T11:18:13Z"
+  "publishedAt": "2027-01-01T17:25:00.000Z"
 }
