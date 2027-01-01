@@ -1,8 +1,302 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T11:18:07.101Z",
-  "publishedAt": "2027-01-01T11:18:07.101Z",
+  "updatedAt": "2027-01-01T17:25:00.000Z",
+  "publishedAt": "2027-01-01T17:25:00.000Z",
   "stories": [
+    {
+      "id": "2027-01-01-texas-state-brad-jackson-portal",
+      "publishedAt": "2027-01-01T14:38:00.000Z",
+      "updatedAt": "2027-01-01T17:25:00.000Z",
+      "headline": "Texas State QB Brad Jackson, 1st-team All-Pac-12, plans to enter portal",
+      "summary": "Texas State is staring at a massive hole under center after redshirt sophomore QB Brad Jackson's agent told ESPN he plans to enter the transfer portal when it opens Monday. Jackson led all G6 quarterbacks over the past two seasons with 8,013 total yards and 76 total touchdowns, throwing for 3,208 yards and 27 scores while rushing for 837 yards and 11 more TDs in 2026. Losing your star quarterback a day after RB Davian Jackson also announced portal plans is a brutal one-two punch for GJ Kinne.",
+      "category": "portal",
+      "topics": [
+        "portal"
+      ],
+      "label": "Credibly Reported",
+      "teams": [
+        "Texas State"
+      ],
+      "conferences": [
+        "Pac-12"
+      ],
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50938071/texas-state-qb-brad-jackson-enter-transfer-portal"
+        }
+      ],
+      "trackerUrl": "https://www.groupoffiveguys.com/transfer-portal-tracker.html"
+    },
+    {
+      "id": "2027-01-01-unlv-jackson-arnold-staying",
+      "publishedAt": "2027-01-01T16:40:00.000Z",
+      "updatedAt": "2027-01-01T17:25:00.000Z",
+      "headline": "Huge win for UNLV: QB Jackson Arnold reportedly plans to stay put",
+      "summary": "UNLV just landed the biggest retention win of the morning, with Matt Zenitz of CBS Sports reporting that standout quarterback Jackson Arnold plans to stay with the Rebels despite Power Four interest. The former five-star put up 2,662 passing yards, 894 rushing yards and 33 total touchdowns in 2026. Keeping a dual-threat playmaker like Arnold keeps UNLV right in the thick of the Mountain West race.",
+      "category": "program",
+      "topics": [
+        "portal",
+        "program"
+      ],
+      "label": "Credibly Reported",
+      "teams": [
+        "UNLV"
+      ],
+      "conferences": [
+        "Mountain West"
+      ],
+      "sources": [
+        {
+          "name": "Matt Zenitz (CBS Sports)",
+          "url": "https://x.com/mzenitz/status/2139038977181004173"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-utep-gm-boller-steps-down-brandon-boone",
+      "publishedAt": "2027-01-01T14:41:00.000Z",
+      "updatedAt": "2027-01-01T17:25:00.000Z",
+      "headline": "Wild GM turn at UTEP: Boller reportedly stepping down, 21-year-old Boone in",
+      "summary": "Just two weeks after UTEP announced Dave Boller as its football general manager on Dec. 18, FootballScoop reports Boller is stepping down because he and head coach Bobby Petrino wanted the personnel operation run differently. ESPN's Pete Thamel reports UTEP is hiring 21-year-old Brandon Boone, a former North Carolina analyst who worked with Petrino and is the son of Yankees manager Aaron Boone, making him the expected youngest GM in college football in 2027. That is a fast pivot in El Paso right before the portal opens Monday.",
+      "category": "program",
+      "topics": [
+        "coaching-staff",
+        "program"
+      ],
+      "label": "Credibly Reported",
+      "teams": [
+        "UTEP"
+      ],
+      "conferences": [
+        "Mountain West"
+      ],
+      "sources": [
+        {
+          "name": "Pete Thamel (ESPN)",
+          "url": "https://x.com/PeteThamel/status/2139009226416459841"
+        },
+        {
+          "name": "FootballScoop",
+          "url": "https://www.footballscoop.com/2027/01/01/sources-dave-boller-stepping-down-utep-general-manager-bobby-petrino-brandon-boone"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-fiu-deandre-mcdaniel-safeties",
+      "publishedAt": "2027-01-01T16:01:00.000Z",
+      "updatedAt": "2027-01-01T17:25:00.000Z",
+      "headline": "FIU goes back to Clemson, reportedly hiring DeAndre McDaniel for secondary",
+      "summary": "FIU is dipping right back into Clemson's defensive room, with Matt Zenitz of CBS Sports and FootballScoop reporting the Panthers are hiring DeAndre McDaniel as defensive pass game coordinator and safeties coach. A former Clemson All-American DB, McDaniel had been on the Tigers' staff since 2015, most recently as senior defensive assistant and assistant DBs coach. Pairing him with reported DC hire Nick Eason gives FIU serious Power Four pedigree on defense.",
+      "category": "coaching",
+      "topics": [
+        "coaching-staff"
+      ],
+      "label": "Credibly Reported",
+      "teams": [
+        "FIU"
+      ],
+      "conferences": [
+        "Conference USA"
+      ],
+      "sources": [
+        {
+          "name": "Matt Zenitz (CBS Sports)",
+          "url": "https://x.com/mzenitz/status/2139029492450365934"
+        },
+        {
+          "name": "FootballScoop",
+          "url": "https://x.com/FootballScoop/status/2139029252733346052"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-new-mexico-cumbie-first-four-staff",
+      "publishedAt": "2026-12-31T16:26:00.000Z",
+      "updatedAt": "2027-01-01T17:25:00.000Z",
+      "headline": "Sonny Cumbie brings four Louisiana Tech staffers to New Mexico, led by OC",
+      "summary": "New Mexico officially announced the first four members of Sonny Cumbie's inaugural 2027 staff, and all four are making the move with him from Louisiana Tech. Nathan Young takes over as offensive coordinator after leading a Bulldogs offense that averaged 33.3 points per game and led the G6 in completion percentage (69.8%), joined by Dave Scholz (assistant HC/sport performance), Dan Sharp (associate HC/special teams) and Justin Apodaca (GM). Continuity like that helps a new staff hit the ground running right out of the gate.",
+      "category": "coaching",
+      "topics": [
+        "coaching-staff"
+      ],
+      "label": "Official",
+      "teams": [
+        "New Mexico",
+        "Louisiana Tech"
+      ],
+      "conferences": [
+        "Mountain West",
+        "Sun Belt"
+      ],
+      "sources": [
+        {
+          "name": "New Mexico Athletics",
+          "url": "https://golobos.com/news/2026/12/31/first-four-on-cumbies-inaugural-staff-announced"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-la-tech-memphis-first-responder-bowl-preview",
+      "publishedAt": "2026-12-31T21:30:00.000Z",
+      "updatedAt": "2027-01-01T17:25:00.000Z",
+      "headline": "First Responder Bowl: LA Tech eyes 10 wins in Luke Olson's debut vs. Memphis",
+      "summary": "Louisiana Tech and Memphis square off Saturday at 2:30 p.m. CT on ABC in the SERVPRO First Responder Bowl in Dallas, marking Luke Olson's head coaching debut for the Bulldogs after two years as DC. LA Tech is chasing its first 10-win season since 2019 after winning the Sun Belt West in its inaugural year in the league. It's the first meeting between these two programs since 1959, with the all-time series tied 5-5.",
+      "category": "game",
+      "topics": [
+        "game-preview"
+      ],
+      "label": "Official",
+      "teams": [
+        "Louisiana Tech",
+        "Memphis"
+      ],
+      "conferences": [
+        "Sun Belt",
+        "American"
+      ],
+      "sources": [
+        {
+          "name": "Louisiana Tech Athletics",
+          "url": "https://latechsports.com/news/2026/12/31/football-preview-la-tech-vs-memphis-servpro-first-responder-bowl"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-washington-state-osborne-michalczik-staff",
+      "publishedAt": "2026-12-31T23:00:00.000Z",
+      "updatedAt": "2027-01-01T17:25:00.000Z",
+      "headline": "Washington State adds Tyler Osborne as QB coach and Jim Michalczik to staff",
+      "summary": "Washington State head coach Kirby Moore officially announced two notable offensive additions: Tyler Osborne as quarterbacks coach and passing game coordinator, and veteran offensive line coach Jim Michalczik as a senior consultant. Osborne arrives from Arizona's staff after helping the Wildcats win 10 games and finish fifth nationally in passing at 316.5 yards per game. Bringing in a proven passing-game mind alongside Michalczik's trench experience is a strong move for Pullman.",
+      "category": "coaching",
+      "topics": [
+        "coaching-staff"
+      ],
+      "label": "Official",
+      "teams": [
+        "Washington State"
+      ],
+      "conferences": [
+        "Pac-12"
+      ],
+      "sources": [
+        {
+          "name": "Washington State Athletics",
+          "url": "https://wsucougars.com/news/2026/12/31/cougar-football-announces-staff-additions-osborne-michalczik-join-staff"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-eastern-michigan-donte-williams-staff-hires",
+      "publishedAt": "2027-01-01T17:03:00.000Z",
+      "updatedAt": "2027-01-01T17:25:00.000Z",
+      "headline": "Donté Williams rounds out EMU staff with Metcalf, Clark and Avery Roberts",
+      "summary": "Eastern Michigan head coach Donté Williams officially added three more pieces to his inaugural 2027 staff over the past 48 hours: former WKU and Georgia assistant David Metcalf (safeties), former Indiana and Georgia strength coach Markell Clark (head football sports performance) and former Oregon State All-American Avery Roberts (inside linebackers, from Idaho). Metcalf and Clark both previously worked with Williams and bring national championship staff experience to Ypsilanti.",
+      "category": "coaching",
+      "topics": [
+        "coaching-staff"
+      ],
+      "label": "Official",
+      "teams": [
+        "Eastern Michigan"
+      ],
+      "conferences": [
+        "MAC"
+      ],
+      "sources": [
+        {
+          "name": "Eastern Michigan Athletics (Metcalf)",
+          "url": "https://emueagles.com/news/2027/1/1/david-metcalf-named-eastern-michigan-football-assistant-coach"
+        },
+        {
+          "name": "Eastern Michigan Athletics (Clark)",
+          "url": "https://emueagles.com/news/2026/12/31/markell-clark-named-emu-head-football-sports-performance-coach"
+        },
+        {
+          "name": "Eastern Michigan Athletics (Roberts)",
+          "url": "https://emueagles.com/news/2026/12/30/avery-roberts-named-eastern-michigan-football-assistant-coach"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-georgia-southern-kee-cabral-defensive-staff",
+      "publishedAt": "2027-01-01T15:55:00.000Z",
+      "updatedAt": "2027-01-01T17:25:00.000Z",
+      "headline": "Georgia Southern hires Tyson Kee for safeties, brings back Victor Cabral on DL",
+      "summary": "Georgia Southern head coach Clay Helton officially fortified his defensive staff with two hires: Tyson Kee as safeties coach from Sun Belt rival South Alabama and former Eagle player and assistant Victor Cabral returning as defensive line coach after coaching defensive ends at Charlotte in 2026. Kee earned AFCA 35 Under 35 honors during his lone season in Mobile, while Cabral is back in Statesboro for his third stint and 15th season overall.",
+      "category": "coaching",
+      "topics": [
+        "coaching-staff"
+      ],
+      "label": "Official",
+      "teams": [
+        "Georgia Southern",
+        "South Alabama",
+        "Charlotte"
+      ],
+      "conferences": [
+        "Sun Belt",
+        "American"
+      ],
+      "sources": [
+        {
+          "name": "Georgia Southern Athletics (Kee)",
+          "url": "https://gseagles.com/news/2027/1/1/football-tyson-kee-hired-as-safeties-coach-at-georgia-southern"
+        },
+        {
+          "name": "Georgia Southern Athletics (Cabral)",
+          "url": "https://gseagles.com/news/2026/12/30/football-victor-cabral-hired-to-coach-defensive-line-of-georgia-southern"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-sam-houston-powledge-adds-segler-brown",
+      "publishedAt": "2026-12-31T17:00:00.000Z",
+      "updatedAt": "2027-01-01T17:25:00.000Z",
+      "headline": "Sam Houston adds alum Kyle Segler to coach OL, Xavier Brown for wideouts",
+      "summary": "Sam Houston head coach Matt Powledge officially added two more offensive assistants on Dec. 31, hiring former Bearkat assistant Kyle Segler as offensive line coach and Xavier Brown as wide receivers coach. Segler returns to his alma mater after two years as co-OC and OL coach at McNeese, where his Cowboys led the Southland in rushing in 2025.",
+      "category": "coaching",
+      "topics": [
+        "coaching-staff"
+      ],
+      "label": "Official",
+      "teams": [
+        "Sam Houston"
+      ],
+      "conferences": [
+        "Conference USA"
+      ],
+      "sources": [
+        {
+          "name": "Sam Houston Athletics",
+          "url": "https://gobearkats.com/news/2026/12/31/football-powledge-adds-segler-brown-to-staff"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-nevada-devin-holiday-cornerbacks",
+      "publishedAt": "2026-12-31T17:59:00.000Z",
+      "updatedAt": "2027-01-01T17:25:00.000Z",
+      "headline": "Nevada hires Idaho State's Devin Holiday to coach Wolf Pack cornerbacks",
+      "summary": "Nevada head coach Jeff Choate officially hired Devin Holiday as the Wolf Pack's new cornerbacks coach. Holiday spent the last five seasons at Idaho State, where two of his corners earned All-Big Sky honors in 2026 while helping elevate the Bengals to the FCS playoffs.",
+      "category": "coaching",
+      "topics": [
+        "coaching-staff"
+      ],
+      "label": "Official",
+      "teams": [
+        "Nevada"
+      ],
+      "conferences": [
+        "Mountain West"
+      ],
+      "sources": [
+        {
+          "name": "Nevada Athletics",
+          "url": "https://nevadawolfpack.com/news/2026/12/31/football-devin-holiday-joins-wolf-pack-football-staff.aspx"
+        }
+      ]
+    },
     {
       "id": "2026-12-31-army-ian-shields-oc",
       "publishedAt": "2027-01-01T11:18:07.101Z",
