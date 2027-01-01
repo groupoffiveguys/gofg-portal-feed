@@ -1,8 +1,137 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T21:01:42.000Z",
-  "publishedAt": "2026-12-31T21:15:38.252Z",
+  "updatedAt": "2027-01-01T11:18:07.101Z",
+  "publishedAt": "2027-01-01T11:18:07.101Z",
   "stories": [
+    {
+      "id": "2026-12-31-army-ian-shields-oc",
+      "publishedAt": "2027-01-01T11:18:07.101Z",
+      "updatedAt": "2027-01-01T11:18:07.101Z",
+      "headline": "Army brings back Ian Shields, and he's bringing the run game with him",
+      "summary": "Army and Ian Shields are getting the band back together. Minot State announced that Shields is leaving his head coaching job there to become Army's offensive coordinator, returning to the job he held at West Point from 2009 to 2013. He takes over an Army offense that ranked second in the FBS in rushing this season, averaging 311.7 yards a game, so buckle up for more handoffs.",
+      "category": "coaching",
+      "label": "Official",
+      "teams": [
+        "Army"
+      ],
+      "conferences": [
+        "American"
+      ],
+      "sources": [
+        {
+          "name": "Minot State Athletics",
+          "url": "https://msubeavers.com/news/2026/12/31/football-minot-states-ian-shields-steps-down-to-take-over-coordinator-role-at-army.aspx"
+        },
+        {
+          "name": "FootballScoop",
+          "url": "https://x.com/FootballScoop/status/2138787757312860198"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-old-dominion-quinn-henicle-portal",
+      "publishedAt": "2027-01-01T11:18:07.101Z",
+      "updatedAt": "2027-01-01T11:18:07.101Z",
+      "headline": "Old Dominion QB and captain Quinn Henicle plans to enter portal",
+      "summary": "Old Dominion could lose its quarterback and a captain in one swing. Redshirt sophomore QB Quinn Henicle, a team captain, plans to enter the portal, per 247Sports, citing Matt Zenitz and Chris Hummer. Henicle threw for 869 yards and seven TDs and ran for another 380 yards and five TDs in 2026, so whoever lands him gets a QB who can hurt you with his arm or his legs.",
+      "category": "portal",
+      "label": "Credibly Reported",
+      "teams": [
+        "Old Dominion"
+      ],
+      "conferences": [
+        "Sun Belt"
+      ],
+      "sources": [
+        {
+          "name": "247Sports Transfer Portal, per Matt Zenitz and Chris Hummer",
+          "url": "https://x.com/247SportsPortal/status/2138783335279116650"
+        }
+      ],
+      "trackerUrl": "https://www.groupoffiveguys.com/transfer-portal-tracker.html"
+    },
+    {
+      "id": "2026-12-31-uconn-merklinger-porter-wilson-ragan-portal",
+      "publishedAt": "2027-01-01T11:18:07.101Z",
+      "updatedAt": "2027-01-01T11:18:07.101Z",
+      "headline": "UConn taking hits on offense as four players plan to enter portal",
+      "summary": "UConn's offensive meeting rooms could have a lot of empty chairs. QB Jake Merklinger, WRs Shamar Porter and Ky \"Flash\" Wilson, and TE Matt Ragan all plan to enter the portal, per On3 and 247Sports. Porter caught 26 passes for 566 yards and four TDs in 2026, so the Huskies need somebody who can go get the ball downfield.",
+      "category": "portal",
+      "label": "Credibly Reported",
+      "teams": [
+        "UConn"
+      ],
+      "conferences": [
+        "FBS Independent"
+      ],
+      "sources": [
+        {
+          "name": "On3 Transfer Portal, per Hayes Fawcett",
+          "url": "https://x.com/TransferPortal/status/2138766289506050076"
+        },
+        {
+          "name": "On3 Transfer Portal, per Pete Nakos",
+          "url": "https://x.com/TransferPortal/status/2138749504790901078"
+        },
+        {
+          "name": "On3 Transfer Portal, per Pete Nakos",
+          "url": "https://x.com/TransferPortal/status/2138752365377560713"
+        },
+        {
+          "name": "247Sports Transfer Portal, per Matt Zenitz and Chris Hummer",
+          "url": "https://x.com/247SportsPortal/status/2138747037541871637"
+        }
+      ],
+      "trackerUrl": "https://www.groupoffiveguys.com/transfer-portal-tracker.html"
+    },
+    {
+      "id": "2026-12-31-texas-state-davian-jackson-portal",
+      "publishedAt": "2027-01-01T11:18:07.101Z",
+      "updatedAt": "2027-01-01T11:18:07.101Z",
+      "headline": "Texas State TD machine Davian Jackson plans to enter portal",
+      "summary": "Texas State could lose the guy who kept finding the end zone. Redshirt freshman RB Davian Jackson plans to enter the portal, per Hayes Fawcett and Pete Nakos of On3. Jackson ran 115 times for 491 yards and 14 TDs this season and caught three more touchdowns, and that's a whole lot of scoring to replace.",
+      "category": "portal",
+      "label": "Credibly Reported",
+      "teams": [
+        "Texas State"
+      ],
+      "conferences": [
+        "Pac-12"
+      ],
+      "sources": [
+        {
+          "name": "On3, Hayes Fawcett",
+          "url": "https://x.com/Hayesfawcett3/status/2138761004137722063"
+        },
+        {
+          "name": "On3, Pete Nakos",
+          "url": "https://x.com/PeteNakos/status/2138762656475472277"
+        }
+      ],
+      "trackerUrl": "https://www.groupoffiveguys.com/transfer-portal-tracker.html"
+    },
+    {
+      "id": "2026-12-31-georgia-state-jabriel-rhodes-nelson-portal",
+      "publishedAt": "2027-01-01T11:18:07.101Z",
+      "updatedAt": "2027-01-01T11:18:07.101Z",
+      "headline": "Georgia State's pass rush takes a shot as Rhodes-Nelson plans to enter portal",
+      "summary": "Quarterbacks in the Sun Belt might sleep a little easier next fall. Georgia State first-team all-conference DL Jabriel Rhodes-Nelson plans to enter the portal, his agency told Matt Zenitz. He had six sacks and 26 tackles this season, and guys who can get after the quarterback like that don't stay on the market long.",
+      "category": "portal",
+      "label": "Credibly Reported",
+      "teams": [
+        "Georgia State"
+      ],
+      "conferences": [
+        "Sun Belt"
+      ],
+      "sources": [
+        {
+          "name": "CBS Sports, Matt Zenitz",
+          "url": "https://x.com/mzenitz/status/2138747689609355617"
+        }
+      ],
+      "trackerUrl": "https://www.groupoffiveguys.com/transfer-portal-tracker.html"
+    },
     {
       "id": "2026-12-31-fiu-nick-eason-dc",
       "publishedAt": "2026-12-31T21:01:42.000Z",
