@@ -1,8 +1,257 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T17:25:00.000Z",
-  "publishedAt": "2027-01-01T17:25:00.000Z",
+  "updatedAt": "2027-01-01T21:09:48.000Z",
+  "publishedAt": "2027-01-01T21:09:48.000Z",
   "stories": [
+    {
+      "id": "2026-12-31-la-tech-memphis-first-responder-bowl-preview",
+      "publishedAt": "2026-12-31T21:30:00.000Z",
+      "updatedAt": "2027-01-01T21:09:48.000Z",
+      "headline": "First Responder Bowl: LA Tech eyes 10 wins in Luke Olson's debut, now at 3 p.m.",
+      "summary": "Louisiana Tech and Memphis now kick off Saturday at 3 p.m. CT in the SERVPRO First Responder Bowl in Dallas, pushed back 30 minutes after the Rose Bowl moved from Friday to Saturday. It's Luke Olson's head coaching debut for the Bulldogs after two years as DC, and LA Tech is chasing its first 10-win season since 2019 after winning the Sun Belt West in its first year in the league. First meeting between these two since 1959, with the all-time series tied 5-5.",
+      "category": "game",
+      "topics": [
+        "game-preview"
+      ],
+      "label": "Official",
+      "teams": [
+        "Louisiana Tech",
+        "Memphis"
+      ],
+      "conferences": [
+        "Sun Belt",
+        "American"
+      ],
+      "sources": [
+        {
+          "name": "Louisiana Tech Athletics (kickoff update)",
+          "url": "https://latechsports.com/news/2027/1/1/football-servpro-first-responder-bowl-update"
+        },
+        {
+          "name": "Louisiana Tech Athletics",
+          "url": "https://latechsports.com/news/2026/12/31/football-preview-la-tech-vs-memphis-servpro-first-responder-bowl"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-eastern-michigan-donte-williams-staff-hires",
+      "publishedAt": "2027-01-01T17:03:00.000Z",
+      "updatedAt": "2027-01-01T21:09:48.000Z",
+      "headline": "Donté Williams keeps building EMU staff, adds Keyan Williams at WR",
+      "summary": "Eastern Michigan head coach Donté Williams officially named Keyan Williams his wide receivers coach Friday after two seasons coaching Sam Houston's receivers. Keyan brings eight seasons of college coaching, including Missouri and Tulane, plus NFL Bill Walsh fellowships with the Ravens and Saints. That's on top of this week's official adds of David Metcalf (safeties), Markell Clark (head football sports performance) and Avery Roberts (inside linebackers).",
+      "category": "coaching",
+      "topics": [
+        "coaching-staff"
+      ],
+      "label": "Official",
+      "teams": [
+        "Eastern Michigan",
+        "Sam Houston",
+        "Tulane"
+      ],
+      "conferences": [
+        "MAC",
+        "Conference USA",
+        "American"
+      ],
+      "sources": [
+        {
+          "name": "Eastern Michigan Athletics (Keyan Williams)",
+          "url": "https://emueagles.com/news/2027/1/1/keyan-williams-named-eastern-michigan-football-assistant-coach"
+        },
+        {
+          "name": "Eastern Michigan Athletics (Metcalf)",
+          "url": "https://emueagles.com/news/2027/1/1/david-metcalf-named-eastern-michigan-football-assistant-coach"
+        },
+        {
+          "name": "Eastern Michigan Athletics (Clark)",
+          "url": "https://emueagles.com/news/2026/12/31/markell-clark-named-emu-head-football-sports-performance-coach"
+        },
+        {
+          "name": "Eastern Michigan Athletics (Roberts)",
+          "url": "https://emueagles.com/news/2026/12/30/avery-roberts-named-eastern-michigan-football-assistant-coach"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-troy-antreal-allen-cornerbacks",
+      "publishedAt": "2027-01-01T20:47:24.000Z",
+      "updatedAt": "2027-01-01T21:09:48.000Z",
+      "headline": "Troy expected to hire EMU's Antreal Allen to coach corners",
+      "summary": "Troy is expected to hire Antreal Allen as its cornerbacks coach, a source told CBS Sports' Matt Zenitz. Allen coached Eastern Michigan's corners this season after a stint as West Georgia's defensive pass game coordinator, and he's got Georgia State on the résumé too. That's a guy who knows the G6 grind.",
+      "category": "coaching",
+      "topics": [
+        "coaching-staff"
+      ],
+      "label": "Credibly Reported",
+      "teams": [
+        "Troy",
+        "Eastern Michigan",
+        "Georgia State"
+      ],
+      "conferences": [
+        "Sun Belt",
+        "MAC"
+      ],
+      "sources": [
+        {
+          "name": "Matt Zenitz (CBS Sports) on X",
+          "url": "https://x.com/mzenitz/status/2139101205372551253"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-arkansas-state-posthuma-richards-staff",
+      "publishedAt": "2027-01-01T20:37:00.000Z",
+      "updatedAt": "2027-01-01T21:09:48.000Z",
+      "headline": "Arkansas State raids SFA: Posthuma takes the QBs, Richards gets the corners",
+      "summary": "Colby Carthel went shopping at Stephen F. Austin. Arkansas State officially named Justin Posthuma quarterbacks coach and Jeff Richards cornerbacks coach, and both come off an SFA team that went 13-2, won a second straight Southland title and made the FCS semifinals. Posthuma's offense put up 42.1 points a game, and Richards is a former NFL and CFL defensive back, so the Red Wolves are getting coaches who've seen it work.",
+      "category": "coaching",
+      "topics": [
+        "coaching-staff"
+      ],
+      "label": "Official",
+      "teams": [
+        "Arkansas State"
+      ],
+      "conferences": [
+        "Sun Belt"
+      ],
+      "sources": [
+        {
+          "name": "Arkansas State Athletics (Posthuma)",
+          "url": "https://astateredwolves.com/news/2027/1/1/football-justin-posthuma-named-a-state-quarterbacks-coach.aspx"
+        },
+        {
+          "name": "Arkansas State Athletics (Richards)",
+          "url": "https://astateredwolves.com/news/2027/1/1/football-jeff-richards-named-a-state-cornerbacks-coach.aspx"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-temple-peter-clarke-russell-sykes-portal",
+      "publishedAt": "2027-01-01T19:52:58.000Z",
+      "updatedAt": "2027-01-01T21:09:48.000Z",
+      "headline": "Temple TE Peter Clarke, two-time All-AAC pick, plans to hit the portal",
+      "summary": "Temple is about to lose one of the better tight ends in the G6. Two-time all-AAC TE Peter Clarke told 247Sports' Chris Hummer he plans to enter the transfer portal after catching 48 passes for 756 yards and 8 TDs over the last two seasons. DL Russell Sykes (27 tackles in 2026, two years of eligibility left) also plans to enter, per Hummer, so the Owls have real experience walking out the door.",
+      "category": "portal",
+      "topics": [
+        "portal"
+      ],
+      "label": "Credibly Reported",
+      "teams": [
+        "Temple"
+      ],
+      "conferences": [
+        "American"
+      ],
+      "sources": [
+        {
+          "name": "Chris Hummer (247Sports) on X",
+          "url": "https://x.com/chris_hummer/status/2139087505144340801"
+        },
+        {
+          "name": "247Sports Portal on X",
+          "url": "https://x.com/247SportsPortal/status/2139094757662244898"
+        }
+      ],
+      "trackerUrl": "https://www.groupoffiveguys.com/transfer-portal-tracker.html"
+    },
+    {
+      "id": "2027-01-01-texas-state-rasheed-jackson-portal",
+      "publishedAt": "2027-01-01T19:16:57.000Z",
+      "updatedAt": "2027-01-01T21:09:48.000Z",
+      "headline": "Texas State's all-conference OL Rasheed Jackson is entering the portal",
+      "summary": "The hits keep coming in San Marcos. All-conference offensive lineman Rasheed Jackson is entering the transfer portal, his rep told CBS Sports' Matt Zenitz, after the 6-7, 340-pounder played 809 snaps this year and gave up just one sack. That's a day-one starter up front leaving right behind star QB Brad Jackson, who plans to enter per ESPN.",
+      "category": "portal",
+      "topics": [
+        "portal"
+      ],
+      "label": "Credibly Reported",
+      "teams": [
+        "Texas State"
+      ],
+      "conferences": [
+        "Pac-12"
+      ],
+      "sources": [
+        {
+          "name": "Matt Zenitz (CBS Sports) on X",
+          "url": "https://x.com/mzenitz/status/2139078443254120701"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50938071/texas-state-qb-brad-jackson-enter-transfer-portal"
+        }
+      ],
+      "trackerUrl": "https://www.groupoffiveguys.com/transfer-portal-tracker.html"
+    },
+    {
+      "id": "2027-01-01-unlv-mcgee-reddicks-crayton-ausbon-portal",
+      "publishedAt": "2027-01-01T18:55:28.000Z",
+      "updatedAt": "2027-01-01T21:09:48.000Z",
+      "headline": "UNLV's WR room takes a hit as Kayden McGee and Taz Reddicks head for the portal",
+      "summary": "Kayden McGee led college football at 25.0 yards per catch, and now the UNLV wideout is entering the portal, per On3's Hayes Fawcett, after 30 catches for 749 yards and 9 TDs. WR Taz Reddicks (25 catches, 388 yards, 4 TDs) plans to enter per Matt Zenitz and Chris Hummer, LB Dee Crayton (54 tackles, two sacks) is entering per the same pair, and EDGE Armand Ausbon plans to enter per On3's Pete Nakos. Whoever's throwing it in Vegas next year is going to need some new targets.",
+      "category": "portal",
+      "topics": [
+        "portal"
+      ],
+      "label": "Credibly Reported",
+      "teams": [
+        "UNLV"
+      ],
+      "conferences": [
+        "Mountain West"
+      ],
+      "sources": [
+        {
+          "name": "Hayes Fawcett (On3) on X",
+          "url": "https://x.com/Hayesfawcett3/status/2139073037656113311"
+        },
+        {
+          "name": "247Sports Portal on X (Reddicks)",
+          "url": "https://x.com/247SportsPortal/status/2139062509168386255"
+        },
+        {
+          "name": "247Sports Portal on X (Crayton)",
+          "url": "https://x.com/247SportsPortal/status/2139069078094684464"
+        },
+        {
+          "name": "On3 Transfer Portal on X (Ausbon)",
+          "url": "https://x.com/TransferPortal/status/2139085769322942799"
+        }
+      ],
+      "trackerUrl": "https://www.groupoffiveguys.com/transfer-portal-tracker.html"
+    },
+    {
+      "id": "2027-01-01-air-force-troy-calhoun-extension-2032",
+      "publishedAt": "2027-01-01T13:48:00.000Z",
+      "updatedAt": "2027-01-01T21:09:48.000Z",
+      "headline": "Air Force locks in Troy Calhoun through 2032",
+      "summary": "Troy Calhoun isn't going anywhere. Per ESPN's Pete Thamel, the Air Force coach agreed to a new six-year deal that runs through 2032, extending a run that started in 2007. He's 149-100 over 20 seasons, just went 10-3, and only Iowa's Kirk Ferentz has a longer current tenure, which is the kind of stability most G6 programs would kill for.",
+      "category": "coaching",
+      "topics": [
+        "coaching-staff",
+        "program"
+      ],
+      "label": "Credibly Reported",
+      "teams": [
+        "Air Force"
+      ],
+      "conferences": [
+        "Mountain West"
+      ],
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50937897/sources-air-force-extends-coach-troy-calhoun-2032"
+        },
+        {
+          "name": "The Gazette",
+          "url": "https://gazette.com/2027/01/01/troy-calhoun-signs-deal-keeping-him-at-air-force-through-2032-report/"
+        }
+      ]
+    },
     {
       "id": "2027-01-01-texas-state-brad-jackson-portal",
       "publishedAt": "2027-01-01T14:38:00.000Z",
@@ -137,32 +386,6 @@
       ]
     },
     {
-      "id": "2026-12-31-la-tech-memphis-first-responder-bowl-preview",
-      "publishedAt": "2026-12-31T21:30:00.000Z",
-      "updatedAt": "2027-01-01T17:25:00.000Z",
-      "headline": "First Responder Bowl: LA Tech eyes 10 wins in Luke Olson's debut vs. Memphis",
-      "summary": "Louisiana Tech and Memphis square off Saturday at 2:30 p.m. CT on ABC in the SERVPRO First Responder Bowl in Dallas, marking Luke Olson's head coaching debut for the Bulldogs after two years as DC. LA Tech is chasing its first 10-win season since 2019 after winning the Sun Belt West in its inaugural year in the league. It's the first meeting between these two programs since 1959, with the all-time series tied 5-5.",
-      "category": "game",
-      "topics": [
-        "game-preview"
-      ],
-      "label": "Official",
-      "teams": [
-        "Louisiana Tech",
-        "Memphis"
-      ],
-      "conferences": [
-        "Sun Belt",
-        "American"
-      ],
-      "sources": [
-        {
-          "name": "Louisiana Tech Athletics",
-          "url": "https://latechsports.com/news/2026/12/31/football-preview-la-tech-vs-memphis-servpro-first-responder-bowl"
-        }
-      ]
-    },
-    {
       "id": "2026-12-31-washington-state-osborne-michalczik-staff",
       "publishedAt": "2026-12-31T23:00:00.000Z",
       "updatedAt": "2027-01-01T17:25:00.000Z",
@@ -183,38 +406,6 @@
         {
           "name": "Washington State Athletics",
           "url": "https://wsucougars.com/news/2026/12/31/cougar-football-announces-staff-additions-osborne-michalczik-join-staff"
-        }
-      ]
-    },
-    {
-      "id": "2027-01-01-eastern-michigan-donte-williams-staff-hires",
-      "publishedAt": "2027-01-01T17:03:00.000Z",
-      "updatedAt": "2027-01-01T17:25:00.000Z",
-      "headline": "Donté Williams rounds out EMU staff with Metcalf, Clark and Avery Roberts",
-      "summary": "Eastern Michigan head coach Donté Williams officially added three more pieces to his inaugural 2027 staff over the past 48 hours: former WKU and Georgia assistant David Metcalf (safeties), former Indiana and Georgia strength coach Markell Clark (head football sports performance) and former Oregon State All-American Avery Roberts (inside linebackers, from Idaho). Metcalf and Clark both previously worked with Williams and bring national championship staff experience to Ypsilanti.",
-      "category": "coaching",
-      "topics": [
-        "coaching-staff"
-      ],
-      "label": "Official",
-      "teams": [
-        "Eastern Michigan"
-      ],
-      "conferences": [
-        "MAC"
-      ],
-      "sources": [
-        {
-          "name": "Eastern Michigan Athletics (Metcalf)",
-          "url": "https://emueagles.com/news/2027/1/1/david-metcalf-named-eastern-michigan-football-assistant-coach"
-        },
-        {
-          "name": "Eastern Michigan Athletics (Clark)",
-          "url": "https://emueagles.com/news/2026/12/31/markell-clark-named-emu-head-football-sports-performance-coach"
-        },
-        {
-          "name": "Eastern Michigan Athletics (Roberts)",
-          "url": "https://emueagles.com/news/2026/12/30/avery-roberts-named-eastern-michigan-football-assistant-coach"
         }
       ]
     },
