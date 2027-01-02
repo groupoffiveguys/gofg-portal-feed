@@ -1,8 +1,389 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T21:09:48.000Z",
-  "publishedAt": "2027-01-01T21:09:48.000Z",
+  "updatedAt": "2027-01-02T15:06:24.000Z",
+  "publishedAt": "2027-01-02T15:06:24.000Z",
   "stories": [
+    {
+      "id": "2027-01-01-oregon-state-takari-hickle-portal",
+      "publishedAt": "2027-01-02T15:06:24.000Z",
+      "updatedAt": "2027-01-02T15:06:24.000Z",
+      "headline": "Oregon State's Pac-12 DPOY Takari Hickle plans to enter the portal",
+      "summary": "That's the best pass rusher in the league potentially up for grabs. Oregon State edge Takari Hickle, the Pac-12 Defensive Player of the Year, plans to enter the transfer portal, his agent told Chris Hummer and Matt Zenitz. He piled up 39 tackles, 17 TFLs, 9 sacks and 56 pressures this year, and guys who get home like that are going to have a long line of suitors.",
+      "category": "portal",
+      "topics": [
+        "portal"
+      ],
+      "label": "Credibly Reported",
+      "teams": [
+        "Oregon State"
+      ],
+      "conferences": [
+        "Pac-12"
+      ],
+      "sources": [
+        {
+          "name": "Chris Hummer (247Sports) on X",
+          "url": "https://x.com/chris_hummer/status/2139193335067628026"
+        },
+        {
+          "name": "Matt Zenitz (CBS Sports) on X",
+          "url": "https://x.com/mzenitz/status/2139193314176065867"
+        }
+      ],
+      "trackerUrl": "https://www.groupoffiveguys.com/transfer-portal-tracker.html"
+    },
+    {
+      "id": "2027-01-01-tulane-agu-guidry-portal",
+      "publishedAt": "2027-01-02T15:06:24.000Z",
+      "updatedAt": "2027-01-02T15:06:24.000Z",
+      "headline": "Tulane's defense takes two big hits as Agu and Guidry plan to enter portal",
+      "summary": "Tulane could be losing production at two levels. All-AAC linebacker Dickson Agu plans to enter the portal as a grad transfer after 134 tackles this season, per Chris Hummer and Pete Nakos, and Matt Zenitz reports DL Geordan Guidry, who had the top PFF grade among American Conference defensive linemen, plans to enter too. That's the guy making the tackles and the guy winning up front, both potentially out the door.",
+      "category": "portal",
+      "topics": [
+        "portal"
+      ],
+      "label": "Credibly Reported",
+      "teams": [
+        "Tulane"
+      ],
+      "conferences": [
+        "American"
+      ],
+      "sources": [
+        {
+          "name": "Chris Hummer (247Sports) on X",
+          "url": "https://x.com/chris_hummer/status/2139140531493986773"
+        },
+        {
+          "name": "Pete Nakos (On3) via On3 Transfer Portal on X",
+          "url": "https://x.com/TransferPortal/status/2139140182750486611"
+        },
+        {
+          "name": "Matt Zenitz (CBS Sports) on X",
+          "url": "https://x.com/mzenitz/status/2139136511438123240"
+        }
+      ],
+      "trackerUrl": "https://www.groupoffiveguys.com/transfer-portal-tracker.html"
+    },
+    {
+      "id": "2027-01-01-eastern-michigan-pat-mccann-oc",
+      "publishedAt": "2027-01-02T15:06:24.000Z",
+      "updatedAt": "2027-01-02T15:06:24.000Z",
+      "headline": "EMU reportedly set to hire Cal play-caller Pat McCann as offensive coordinator",
+      "summary": "Donté Williams reportedly has his OC. Eastern Michigan is expected to name Cal pass game coordinator Pat McCann its offensive coordinator, per FootballScoop's Scott Roussel. McCann took over Cal's play-calling midseason and ran Fresno State's offense in 2023 and 2024, so he won't be learning on the job in Ypsilanti.",
+      "category": "coaching",
+      "topics": [
+        "coaching-staff"
+      ],
+      "label": "Credibly Reported",
+      "teams": [
+        "Eastern Michigan"
+      ],
+      "conferences": [
+        "MAC"
+      ],
+      "sources": [
+        {
+          "name": "FootballScoop, Scott Roussel",
+          "url": "https://www.footballscoop.com/2027/01/01/eastern-michigan-pat-mccann-offensive-coordinator-cal-donte-williams"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-ohio-north-dakota-state-arizona-bowl-preview",
+      "publishedAt": "2027-01-02T15:06:24.000Z",
+      "updatedAt": "2027-01-02T15:06:24.000Z",
+      "headline": "Arizona Bowl: Ohio puts its seven-game bowl win streak on the line vs. NDSU",
+      "summary": "Ohio has won seven straight bowl games, tied with Northwestern for the longest active streak, and a win over North Dakota State in Tucson today would give the Bobcats sole ownership, per WOUB. John Hauser's comments point to true freshman QB Levi Davis getting the start against a 10-3 Bison team that lost the Mountain West title game 30-27 to New Mexico in its first FBS season. Kickoff is 4:30 p.m. ET (3:30 CT) on The CW.",
+      "category": "game",
+      "topics": [
+        "game-preview"
+      ],
+      "label": "Credibly Reported",
+      "teams": [
+        "Ohio",
+        "North Dakota State"
+      ],
+      "conferences": [
+        "MAC",
+        "Mountain West"
+      ],
+      "sources": [
+        {
+          "name": "WOUB Public Media, Ty Carpenter",
+          "url": "https://woub.org/2027/01/01/preview-ohio-football-heads-west-to-face-north-dakota-state-in-the-snoop-dogg-arizona-bowl/"
+        },
+        {
+          "name": "Ohio Football on X",
+          "url": "https://x.com/OhioFootball/status/2139346225769877937"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-north-texas-peyton-taylor-baron-tipton-portal",
+      "publishedAt": "2027-01-02T15:06:24.000Z",
+      "updatedAt": "2027-01-02T15:06:24.000Z",
+      "headline": "North Texas could lose a ballhawk and a big-play WR as two plan to enter portal",
+      "summary": "North Texas CB Peyton Taylor, who picked off 4 passes with 7 PBUs in 2026, plans to enter the transfer portal, per On3's Pete Nakos. WR Baron Tipton plans to enter too after 27 catches for 535 yards and 5 TDs, nearly 20 yards a grab. That's two playmakers the Mean Green would have to replace on both sides of the ball.",
+      "category": "portal",
+      "topics": [
+        "portal"
+      ],
+      "label": "Credibly Reported",
+      "teams": [
+        "North Texas"
+      ],
+      "conferences": [
+        "American"
+      ],
+      "sources": [
+        {
+          "name": "Pete Nakos (On3) via On3 Transfer Portal on X",
+          "url": "https://x.com/TransferPortal/status/2139186657811153002"
+        },
+        {
+          "name": "Pete Nakos (On3) via On3 Transfer Portal on X",
+          "url": "https://x.com/TransferPortal/status/2139121558996091272"
+        }
+      ],
+      "trackerUrl": "https://www.groupoffiveguys.com/transfer-portal-tracker.html"
+    },
+    {
+      "id": "2027-01-01-liberty-farrar-alloway-foster-portal",
+      "publishedAt": "2027-01-02T15:06:24.000Z",
+      "updatedAt": "2027-01-02T15:06:24.000Z",
+      "headline": "Liberty's linebacker room thins out as three players plan to enter portal",
+      "summary": "Liberty linebacker Derrell Farrar, a former App State transfer with 209 career tackles, plans to enter the portal, per On3's Pete Nakos. LB Ellis Alloway plans to enter per Chris Hummer, and OL Jude Foster, who came over from Ole Miss, plans to enter per Matt Zenitz and Hummer. Farrar's the big one here, a veteran who's been around the ball for years.",
+      "category": "portal",
+      "topics": [
+        "portal"
+      ],
+      "label": "Credibly Reported",
+      "teams": [
+        "Liberty"
+      ],
+      "conferences": [
+        "Conference USA"
+      ],
+      "sources": [
+        {
+          "name": "Pete Nakos (On3) via On3 Transfer Portal on X",
+          "url": "https://x.com/TransferPortal/status/2139127558289465510"
+        },
+        {
+          "name": "247Sports Portal on X (Alloway)",
+          "url": "https://x.com/247SportsPortal/status/2139142145198158064"
+        },
+        {
+          "name": "247Sports Portal on X (Foster)",
+          "url": "https://x.com/247SportsPortal/status/2139160598151582168"
+        }
+      ],
+      "trackerUrl": "https://www.groupoffiveguys.com/transfer-portal-tracker.html"
+    },
+    {
+      "id": "2027-01-01-arkansas-state-drew-dickey-nigel-nelson-portal",
+      "publishedAt": "2027-01-02T15:06:24.000Z",
+      "updatedAt": "2027-01-02T15:06:24.000Z",
+      "headline": "Arkansas State QB Drew Dickey and LB Nigel Nelson plan to enter portal",
+      "summary": "Arkansas State QB Drew Dickey plans to enter the transfer portal, per Matt Zenitz and Chris Hummer, after throwing for 179 yards and 2 TDs on 76.9% passing this season. LB Nigel Nelson plans to enter too, per Hummer. He made 54 tackles as a true freshman before injuries limited him in 2026, so that's a young tackler already proven on the field.",
+      "category": "portal",
+      "topics": [
+        "portal"
+      ],
+      "label": "Credibly Reported",
+      "teams": [
+        "Arkansas State"
+      ],
+      "conferences": [
+        "Sun Belt"
+      ],
+      "sources": [
+        {
+          "name": "247Sports Portal on X (Dickey)",
+          "url": "https://x.com/247SportsPortal/status/2139178275134210051"
+        },
+        {
+          "name": "247Sports Portal on X (Nelson)",
+          "url": "https://x.com/247SportsPortal/status/2139144540820844580"
+        }
+      ],
+      "trackerUrl": "https://www.groupoffiveguys.com/transfer-portal-tracker.html"
+    },
+    {
+      "id": "2027-01-01-southern-miss-braden-cain-portal",
+      "publishedAt": "2027-01-02T15:06:24.000Z",
+      "updatedAt": "2027-01-02T15:06:24.000Z",
+      "headline": "Southern Miss LT Braden Cain, a 31-start vet, plans to enter the portal",
+      "summary": "Protecting the blind side is a big deal, and Southern Miss might have to find a new guy to do it. Left tackle Braden Cain plans to enter the portal, his agent told 247Sports' Chris Hummer, with 31 career starts and two years of eligibility left. He allowed just 3 sacks on 429 pass-blocking snaps in 2026, per PFF.",
+      "category": "portal",
+      "topics": [
+        "portal"
+      ],
+      "label": "Credibly Reported",
+      "teams": [
+        "Southern Miss"
+      ],
+      "conferences": [
+        "Sun Belt"
+      ],
+      "sources": [
+        {
+          "name": "247Sports Portal on X",
+          "url": "https://x.com/247SportsPortal/status/2139192405341470845"
+        }
+      ],
+      "trackerUrl": "https://www.groupoffiveguys.com/transfer-portal-tracker.html"
+    },
+    {
+      "id": "2027-01-01-old-dominion-khilen-gates-portal",
+      "publishedAt": "2027-01-02T15:06:24.000Z",
+      "updatedAt": "2027-01-02T15:06:24.000Z",
+      "headline": "Old Dominion OL Khi'Len Gates, a 22-game starter, plans to enter portal",
+      "summary": "Old Dominion's offensive line could lose an experienced piece. Khi'Len Gates plans to enter the transfer portal, per On3's Pete Nakos, after making 22 starts in 28 career games. That's a lot of snaps walking out the door up front for the Monarchs.",
+      "category": "portal",
+      "topics": [
+        "portal"
+      ],
+      "label": "Credibly Reported",
+      "teams": [
+        "Old Dominion"
+      ],
+      "conferences": [
+        "Sun Belt"
+      ],
+      "sources": [
+        {
+          "name": "Pete Nakos (On3) via On3 Transfer Portal on X",
+          "url": "https://x.com/TransferPortal/status/2139117216805290011"
+        }
+      ],
+      "trackerUrl": "https://www.groupoffiveguys.com/transfer-portal-tracker.html"
+    },
+    {
+      "id": "2027-01-02-kennesaw-state-isaac-paul-portal",
+      "publishedAt": "2027-01-02T15:06:24.000Z",
+      "updatedAt": "2027-01-02T15:06:24.000Z",
+      "headline": "Kennesaw State safety Isaac Paul plans to enter portal with one year left",
+      "summary": "Kennesaw State safety Isaac Paul posted that he'll be entering the transfer portal with one year of eligibility remaining, and his rep told 247Sports' Chris Hummer he plans to enter. He's piled up 180 tackles and 2 INTs over the last three years, the kind of steady back-end production that plays anywhere.",
+      "category": "portal",
+      "topics": [
+        "portal"
+      ],
+      "label": "Credibly Reported",
+      "teams": [
+        "Kennesaw State"
+      ],
+      "conferences": [
+        "Conference USA"
+      ],
+      "sources": [
+        {
+          "name": "Isaac Paul on X",
+          "url": "https://x.com/Ike_3p/status/2139372654897549451"
+        },
+        {
+          "name": "247Sports Portal on X",
+          "url": "https://x.com/247SportsPortal/status/2139374634684309663"
+        }
+      ],
+      "trackerUrl": "https://www.groupoffiveguys.com/transfer-portal-tracker.html"
+    },
+    {
+      "id": "2027-01-01-texas-state-rasheed-jackson-portal",
+      "publishedAt": "2027-01-01T19:16:57.000Z",
+      "updatedAt": "2027-01-02T15:06:24.000Z",
+      "headline": "Texas State's all-conference OL Rasheed Jackson plans to enter the portal",
+      "summary": "The hits keep coming in San Marcos. All-conference offensive lineman Rasheed Jackson plans to enter the transfer portal, his rep told CBS Sports' Matt Zenitz, after the 6-7, 340-pounder played 809 snaps this year and gave up just one sack. That's a day-one starter up front leaving right behind star QB Brad Jackson, who plans to enter per ESPN.",
+      "category": "portal",
+      "topics": [
+        "portal"
+      ],
+      "label": "Credibly Reported",
+      "teams": [
+        "Texas State"
+      ],
+      "conferences": [
+        "Pac-12"
+      ],
+      "sources": [
+        {
+          "name": "Matt Zenitz (CBS Sports) on X",
+          "url": "https://x.com/mzenitz/status/2139078443254120701"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50938071/texas-state-qb-brad-jackson-enter-transfer-portal"
+        }
+      ],
+      "trackerUrl": "https://www.groupoffiveguys.com/transfer-portal-tracker.html"
+    },
+    {
+      "id": "2027-01-01-unlv-mcgee-reddicks-crayton-ausbon-portal",
+      "publishedAt": "2027-01-01T18:55:28.000Z",
+      "updatedAt": "2027-01-02T15:06:24.000Z",
+      "headline": "UNLV's WR room takes a hit as Kayden McGee and Taz Reddicks plan to enter portal",
+      "summary": "Kayden McGee led college football at 25.0 yards per catch, and now the UNLV wideout plans to enter the portal, per On3's Hayes Fawcett, after 30 catches for 749 yards and 9 TDs. WR Taz Reddicks (25 catches, 388 yards, 4 TDs) plans to enter per Matt Zenitz and Chris Hummer, LB Dee Crayton (54 tackles, two sacks) plans to enter per the same pair, and EDGE Armand Ausbon plans to enter per On3's Pete Nakos. Whoever's throwing it in Vegas next year is going to need some new targets.",
+      "category": "portal",
+      "topics": [
+        "portal"
+      ],
+      "label": "Credibly Reported",
+      "teams": [
+        "UNLV"
+      ],
+      "conferences": [
+        "Mountain West"
+      ],
+      "sources": [
+        {
+          "name": "Hayes Fawcett (On3) on X",
+          "url": "https://x.com/Hayesfawcett3/status/2139073037656113311"
+        },
+        {
+          "name": "247Sports Portal on X (Reddicks)",
+          "url": "https://x.com/247SportsPortal/status/2139062509168386255"
+        },
+        {
+          "name": "247Sports Portal on X (Crayton)",
+          "url": "https://x.com/247SportsPortal/status/2139069078094684464"
+        },
+        {
+          "name": "On3 Transfer Portal on X (Ausbon)",
+          "url": "https://x.com/TransferPortal/status/2139085769322942799"
+        }
+      ],
+      "trackerUrl": "https://www.groupoffiveguys.com/transfer-portal-tracker.html"
+    },
+    {
+      "id": "2027-01-01-air-force-troy-calhoun-extension-2032",
+      "publishedAt": "2027-01-01T13:48:00.000Z",
+      "updatedAt": "2027-01-02T15:06:24.000Z",
+      "headline": "Air Force reportedly locks in Troy Calhoun through 2032",
+      "summary": "Troy Calhoun isn't going anywhere. Per ESPN's Pete Thamel, the Air Force coach agreed to a new six-year deal that runs through 2032, extending a run that started in 2007. He's 149-100 over 20 seasons, just went 10-3, and only Iowa's Kirk Ferentz has a longer current tenure, which is the kind of stability most G6 programs would kill for.",
+      "category": "coaching",
+      "topics": [
+        "coaching-staff",
+        "program"
+      ],
+      "label": "Credibly Reported",
+      "teams": [
+        "Air Force"
+      ],
+      "conferences": [
+        "Mountain West"
+      ],
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50937897/sources-air-force-extends-coach-troy-calhoun-2032"
+        },
+        {
+          "name": "The Gazette",
+          "url": "https://gazette.com/2027/01/01/troy-calhoun-signs-deal-keeping-him-at-air-force-through-2032-report/"
+        }
+      ]
+    },
     {
       "id": "2026-12-31-la-tech-memphis-first-responder-bowl-preview",
       "publishedAt": "2026-12-31T21:30:00.000Z",
@@ -156,101 +537,6 @@
         }
       ],
       "trackerUrl": "https://www.groupoffiveguys.com/transfer-portal-tracker.html"
-    },
-    {
-      "id": "2027-01-01-texas-state-rasheed-jackson-portal",
-      "publishedAt": "2027-01-01T19:16:57.000Z",
-      "updatedAt": "2027-01-01T21:09:48.000Z",
-      "headline": "Texas State's all-conference OL Rasheed Jackson is entering the portal",
-      "summary": "The hits keep coming in San Marcos. All-conference offensive lineman Rasheed Jackson is entering the transfer portal, his rep told CBS Sports' Matt Zenitz, after the 6-7, 340-pounder played 809 snaps this year and gave up just one sack. That's a day-one starter up front leaving right behind star QB Brad Jackson, who plans to enter per ESPN.",
-      "category": "portal",
-      "topics": [
-        "portal"
-      ],
-      "label": "Credibly Reported",
-      "teams": [
-        "Texas State"
-      ],
-      "conferences": [
-        "Pac-12"
-      ],
-      "sources": [
-        {
-          "name": "Matt Zenitz (CBS Sports) on X",
-          "url": "https://x.com/mzenitz/status/2139078443254120701"
-        },
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50938071/texas-state-qb-brad-jackson-enter-transfer-portal"
-        }
-      ],
-      "trackerUrl": "https://www.groupoffiveguys.com/transfer-portal-tracker.html"
-    },
-    {
-      "id": "2027-01-01-unlv-mcgee-reddicks-crayton-ausbon-portal",
-      "publishedAt": "2027-01-01T18:55:28.000Z",
-      "updatedAt": "2027-01-01T21:09:48.000Z",
-      "headline": "UNLV's WR room takes a hit as Kayden McGee and Taz Reddicks head for the portal",
-      "summary": "Kayden McGee led college football at 25.0 yards per catch, and now the UNLV wideout is entering the portal, per On3's Hayes Fawcett, after 30 catches for 749 yards and 9 TDs. WR Taz Reddicks (25 catches, 388 yards, 4 TDs) plans to enter per Matt Zenitz and Chris Hummer, LB Dee Crayton (54 tackles, two sacks) is entering per the same pair, and EDGE Armand Ausbon plans to enter per On3's Pete Nakos. Whoever's throwing it in Vegas next year is going to need some new targets.",
-      "category": "portal",
-      "topics": [
-        "portal"
-      ],
-      "label": "Credibly Reported",
-      "teams": [
-        "UNLV"
-      ],
-      "conferences": [
-        "Mountain West"
-      ],
-      "sources": [
-        {
-          "name": "Hayes Fawcett (On3) on X",
-          "url": "https://x.com/Hayesfawcett3/status/2139073037656113311"
-        },
-        {
-          "name": "247Sports Portal on X (Reddicks)",
-          "url": "https://x.com/247SportsPortal/status/2139062509168386255"
-        },
-        {
-          "name": "247Sports Portal on X (Crayton)",
-          "url": "https://x.com/247SportsPortal/status/2139069078094684464"
-        },
-        {
-          "name": "On3 Transfer Portal on X (Ausbon)",
-          "url": "https://x.com/TransferPortal/status/2139085769322942799"
-        }
-      ],
-      "trackerUrl": "https://www.groupoffiveguys.com/transfer-portal-tracker.html"
-    },
-    {
-      "id": "2027-01-01-air-force-troy-calhoun-extension-2032",
-      "publishedAt": "2027-01-01T13:48:00.000Z",
-      "updatedAt": "2027-01-01T21:09:48.000Z",
-      "headline": "Air Force locks in Troy Calhoun through 2032",
-      "summary": "Troy Calhoun isn't going anywhere. Per ESPN's Pete Thamel, the Air Force coach agreed to a new six-year deal that runs through 2032, extending a run that started in 2007. He's 149-100 over 20 seasons, just went 10-3, and only Iowa's Kirk Ferentz has a longer current tenure, which is the kind of stability most G6 programs would kill for.",
-      "category": "coaching",
-      "topics": [
-        "coaching-staff",
-        "program"
-      ],
-      "label": "Credibly Reported",
-      "teams": [
-        "Air Force"
-      ],
-      "conferences": [
-        "Mountain West"
-      ],
-      "sources": [
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50937897/sources-air-force-extends-coach-troy-calhoun-2032"
-        },
-        {
-          "name": "The Gazette",
-          "url": "https://gazette.com/2027/01/01/troy-calhoun-signs-deal-keeping-him-at-air-force-through-2032-report/"
-        }
-      ]
     },
     {
       "id": "2027-01-01-texas-state-brad-jackson-portal",
